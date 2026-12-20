@@ -1,21 +1,14 @@
 # Roots of Heritage — Jemaah in Motion
+This is a buildless static web exhibition. Start a local server inside the extracted folder (e.g. python -m http.server 8000) and open http://localhost:8000. Data is loaded from JSON, so opening index.html directly as a file won't work reliably.
 
-Mobile-first static exhibition for Gedung Tabib, Pulau Penyengat.
+## Content and design
+- data/plants.json — 25 plant records, English & Indonesian descriptions, image paths, references, dates, verification flags, and optional interactive anatomy.
+- data/project.json — project stage, title, heritage reference, timeline, optional real before/after photographs and video.
+- data/team.json — team members and acknowledgements.
+- assets/ — optimized WebP photographs/illustrations.
+- css/style.css — styles and animation.
+- js/app.js — navigation, rendering, search, language toggle, plant dialogs and interactive components.
 
-## Local editing
-Extract the ZIP. Open the folder in VS Code and open index.html in a browser (or use a local static preview). No build or npm install is required.
+All image paths in JSON are relative to the published website, such as assets/plant-name.webp. Add actualPhoto and plantingDate to plants.json when available; use verified only once the specimen has been confirmed. Add beforePhoto and afterPhoto in project.json after documenting the site. Add team members as objects with name, role, roleId, photo. Add verified sources and avoid health treatment claims.
 
-- index.html: page shell/navigation
-- style.css: visual design and animations
-- app.js: page content, plant data, search, filters and profiles; the plants array is at the top
-- assets/: WebP images (illustrative, not verified specimen photographs)
-- netlify.toml: Netlify publish directory
-
-## GitHub + Netlify
-1. Create a private GitHub repository and upload or push the extracted files into its root.
-2. In Netlify, import an existing GitHub repository and select that repository.
-3. Set production branch to main (or your repository default branch), leave the build command empty, and use . for the publish directory.
-4. Deploy, test on a phone, and keep the same public site URL in the plaque QR code.
-5. For future updates, commit and push the edited files to the production branch; Netlify redeploys automatically.
-
-Plant identifications and project status are preliminary. Replace illustrative imagery with actual specimen photographs and confirm local names before public use.
+For Netlify, upload the extracted contents to your own repository root; publish directory is .. Build command is blank. Deploy the same project on every update to keep its QR URL unchanged.

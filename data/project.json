@@ -1,0 +1,37 @@
+{
+  "name": "Roots of Heritage",
+  "place": "Gedung Tabib, Pulau Penyengat",
+  "team": "Jemaah in Motion",
+  "institution": "Singapore Institute of Technology",
+  "stage": "planning",
+  "plaqueUrl": null,
+  "heritageReference": "https://disbudpar.tanjungpinangkota.go.id/destinasi-detail/gedung-tabib",
+  "documentary": {
+    "beforePhoto": null,
+    "afterPhoto": null,
+    "video": null
+  },
+  "timeline": [
+    {
+      "en": "Research & planning",
+      "id": "Riset dan perencanaan",
+      "detailEn": "Prepare plant records, consult local knowledge and plan the approved garden area.",
+      "detailId": "Menyiapkan catatan tanaman, menggali pengetahuan lokal, dan merencanakan area kebun yang disetujui.",
+      "status": "current"
+    },
+    {
+      "en": "Planting at Gedung Tabib",
+      "id": "Penanaman di Gedung Tabib",
+      "detailEn": "Establish the garden, record the plants and document the team's work.",
+      "detailId": "Membangun kebun, mencatat tanaman, dan mendokumentasikan kerja tim.",
+      "status": "upcoming"
+    },
+    {
+      "en": "Share & sustain",
+      "id": "Berbagi dan merawat",
+      "detailEn": "Connect the plaque to this exhibition and continue the garden's story.",
+      "detailId": "Menghubungkan plakat dengan pameran ini dan melanjutkan kisah kebun.",
+      "status": "upcoming"
+    }
+  ]
+}
