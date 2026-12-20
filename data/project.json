@@ -14,23 +14,23 @@
   "timeline": [
     {
       "en": "Research & planning",
-      "id": "Riset dan perencanaan",
+      "mr": "Kajian dan perancangan",
       "detailEn": "Prepare plant records, consult local knowledge and plan the approved garden area.",
-      "detailId": "Menyiapkan catatan tanaman, menggali pengetahuan lokal, dan merencanakan area kebun yang disetujui.",
+      "detailMr": "Menyiapkan catatan tanaman, menggali ilmu tempatan, dan merancang kawasan kebun yang diluluskan.",
       "status": "current"
     },
     {
       "en": "Planting at Gedung Tabib",
-      "id": "Penanaman di Gedung Tabib",
+      "mr": "Menanam di Gedung Tabib",
       "detailEn": "Establish the garden, record the plants and document the team's work.",
-      "detailId": "Membangun kebun, mencatat tanaman, dan mendokumentasikan kerja tim.",
+      "detailMr": "Membina kebun, mencatat tanaman, dan mendokumentasikan kerje pasukan.",
       "status": "upcoming"
     },
     {
       "en": "Share & sustain",
-      "id": "Berbagi dan merawat",
+      "mr": "Berkongsi dan memelihara",
       "detailEn": "Connect the plaque to this exhibition and continue the garden's story.",
-      "detailId": "Menghubungkan plakat dengan pameran ini dan melanjutkan kisah kebun.",
+      "detailMr": "Menghubungkan plakat dengan pameran ini dan menyambung kisah kebun.",
       "status": "upcoming"
     }
   ]

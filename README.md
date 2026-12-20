@@ -2,7 +2,7 @@
 This is a buildless static web exhibition. Start a local server inside the extracted folder (e.g. python -m http.server 8000) and open http://localhost:8000. Data is loaded from JSON, so opening index.html directly as a file won't work reliably.
 
 ## Content and design
-- data/plants.json — 25 plant records, English & Indonesian descriptions, image paths, references, dates, verification flags, and optional interactive anatomy.
+- data/plants.json — 25 plant records, English & Riau Malay (Melayu Riau) descriptions, image paths, references, dates, verification flags, and optional interactive anatomy.
 - data/project.json — project stage, title, heritage reference, timeline, optional real before/after photographs and video.
 - data/team.json — team members and acknowledgements.
 - assets/ — optimized WebP photographs/illustrations.
