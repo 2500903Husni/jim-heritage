@@ -32,3 +32,18 @@ footer .arabic-mark{color:#d6c497;border-color:#e9dfc74d}
 .plant-card .plant-image,.plant-card.tall .plant-image,.feature-rail .plant-image,.feature-rail .plant-card.tall .plant-image{aspect-ratio:1/1}
 @media(min-width:720px){.feature-rail .plant-card.tall .plant-image{aspect-ratio:1/1}}
 .detail-row.reference span a{display:block}
+
+/* About intro with the team photo behind it */
+.page-intro.photo-intro{background:linear-gradient(90deg,#12291df0 0%,#12291dc4 45%,#12291d66 100%),url('../assets/hero.webp') center 40%/cover no-repeat,var(--green);min-height:min(58vh,560px);display:flex;align-items:flex-end}
+.page-intro.photo-intro>div{width:100%}
+.page-intro.photo-intro:after{display:none}
+
+/* Care, learn, preserve: three square cards */
+.mission{counter-reset:mission;margin-top:36px}
+.mission-card{counter-increment:mission;position:relative;display:flex;flex-direction:column;justify-content:flex-start;aspect-ratio:1/1;padding:104px 30px 30px;background:#fffdf8;border:1px solid var(--line);border-top:3px solid var(--gold);transition:transform .3s ease,box-shadow .3s ease}
+.mission-card:before{content:counter(mission,decimal-leading-zero);position:absolute;top:24px;left:30px;font-family:var(--serif);font-size:44px;line-height:1;color:var(--gold)}
+.mission-card h3{font-size:24px;line-height:1.2}
+.mission-card p{margin-top:12px;font-size:15px}
+.mission-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #20372a14}
+@media(min-width:720px){.mission{grid-template-columns:repeat(3,1fr);gap:24px}}
+@media(max-width:719px){.mission-card{aspect-ratio:auto;min-height:220px}}
