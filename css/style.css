@@ -82,3 +82,13 @@ footer .arabic-mark{color:#d6c497;border-color:#e9dfc74d}
 .story-body .profile-actions{margin-top:30px;justify-content:flex-end}
 .story-body .profile-actions .btn{flex:0 1 auto}
 @media(min-width:720px){.story-body{padding:42px 56px 52px}}
+
+/* Picture credits */
+.photo-credit{margin:0;padding:9px 20px;font-size:12.5px;line-height:1.5;color:var(--muted);background:#efe9d9;max-width:none}
+.photo-credit a,.credits a{text-decoration:underline;text-underline-offset:3px;color:#48643b}
+.credits{margin-top:18px;border-top:1px solid var(--line);padding-top:14px;font-size:14px}
+.credits summary{cursor:pointer;font-weight:600;color:var(--green);min-height:32px;display:flex;align-items:center}
+.credits ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px 28px;color:var(--muted)}
+.credits li{line-height:1.5}
+.credits li strong{display:block;color:var(--ink);font-weight:600}
+@media(min-width:720px){.credits ul{grid-template-columns:1fr 1fr}}
