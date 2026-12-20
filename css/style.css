@@ -28,3 +28,7 @@ footer .arabic-mark{color:#d6c497;border-color:#e9dfc74d}
 @media(max-width:340px){.header .brandmark{font-size:25px}.arabic-mark{font-size:23px}.header nav{gap:7px;font-size:11.5px}.header-right{gap:5px}.language{min-width:33px}.brand-lockup{gap:4px}}
 
 .arabic-mark{font-size:39px}.hero-arabic{font-weight:500}@media(max-width:420px){.arabic-mark{font-size:31px}}@media(max-width:340px){.arabic-mark{font-size:27px}}
+/* Uniform picture frames: every plant card uses the same square frame, matching the 1:1 source images, so nothing is cropped or stretched. */
+.plant-card .plant-image,.plant-card.tall .plant-image,.feature-rail .plant-image,.feature-rail .plant-card.tall .plant-image{aspect-ratio:1/1}
+@media(min-width:720px){.feature-rail .plant-card.tall .plant-image{aspect-ratio:1/1}}
+.detail-row.reference span a{display:block}
