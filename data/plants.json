@@ -1,16 +1,15 @@
 [
   {
     "id": 1,
-    "name": "Kaca Beling",
-    "latin": "Strobilanthes crispa",
-    "category": "Leafy herbs",
+    "name": "Daun Urang-Aring",
+    "latin": "Eclipta prostrata",
     "image": null,
-    "description": "A shrub whose long leaves can feel rough, called pecah beling or pecah kaca in Malaysia and keji beling in Indonesia. In Malaysia the leaves are brewed as a tea that local people believe helps with kidney stones, often together with misai kucing (Zakaria et al., 2023). Research so far is mostly laboratory and animal work, and clinical evidence is limited.",
-    "englishName": "Keji beling",
-    "descriptionMr": "Semak berdaun panjang yang kadang terasa kasar, dipanggil pecah beling atau pecah kaca di Malaysia dan keji beling di Indonesia. Di Malaysia daunnya direbus jadi teh yang dipercayai orang boleh membantu batu karang (batu buah pinggang), selalunya bersama misai kucing (Zakaria et al., 2023). Kajian setakat ini kebanyakannya dibuat di makmal dan pada haiwan; bukti klinikalnya masih terhad.",
-    "plantingDate": null,
+    "description": "A low herb with small white flower heads. PROSEA records the juice used to dye hair black and encourage its growth, and the Malaysian Herbal Monograph notes a leaf decoction drunk and leaves used in hair treatment. In Malaysia a root decoction with cumin has been given to women after childbirth, and in Java the leaves are eaten raw as lalap.",
+    "englishName": "False daisy",
+    "descriptionMr": "Herba rendah dengan kepala bunga kecil berwarna putih. PROSEA mencatat sarinya dipakai untuk menghitamkan rambut dan merangsang pertumbuhannya, dan Monograf Herba Malaysia mencatat air rebusan daun yang diminum serta daun untuk penjagaan rambut. Di Malaysia air rebusan akar dengan jintan pernah diberikan kepada perempuan lepas bersalin, dan di Jawa daunnya dimakan mentah sebagai ulam.",
+    "plantingDate": "2026-12-20",
     "actualPhoto": null,
-    "verified": false,
+    "verified": true,
     "notes": null,
     "reference": null,
     "traits": null,
@@ -19,218 +18,42 @@
     "growingMr": null,
     "illustration": null,
     "hotspots": [],
-    "traditionalUses": "The leaves are used, as a tea or infusion. Anyone with kidney disease, or taking medicine that affects fluid balance, should ask a doctor first.",
-    "traditionalUsesMr": "Bahagian yang dipakai ialah daun, dibuat teh atau air rebusan. Orang yang ada penyakit buah pinggang, atau yang makan ubat yang menjejaskan keseimbangan cecair badan, eloklah bertanya doktor dulu.",
+    "traditionalUses": "Leaves are the part most used. The monograph classes the uses as folk uses.",
+    "traditionalUsesMr": "Bahagian yang paling kerap dipakai ialah daun. Monograf menggolongkan kegunaan ini sebagai kegunaan tradisional.",
     "references": [
       {
-        "name": "Zakaria et al. (2023), Journal of Herbal Medicine",
-        "url": "https://irep.iium.edu.my/107129/"
+        "name": "Malaysian Herbal Monograph: Urang-aring leaves",
+        "url": "https://globinmed.com/?p=31588"
       },
       {
-        "name": "Review of keji beling, Jurnal Jamu Indonesia (2025)",
-        "url": "https://jamu-journal.ipb.ac.id/index.php/JJI/article/download/305/188"
+        "name": "PROSEA: Eclipta prostrata",
+        "url": "https://uses.plantnet-project.org/en/Eclipta_alba_(PROSEA)"
       }
     ],
-    "photo": "photos/kaca-beling.webp",
+    "photo": "photos/urang-aring.webp",
     "photoType": "photo",
     "photoCredit": {
-      "author": "阿橋 HQ",
-      "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "author": "Billjones94",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "cropped": false,
-      "source": "https://commons.wikimedia.org/wiki/File:%E9%BB%91%E9%9D%A2%E5%B0%87%E8%BB%8D_Strobilanthes_crispus_-%E6%AA%B3%E5%9F%8E%E6%A4%8D%E7%89%A9%E5%9C%92_Penang_Botanic_Garden-_(9216126012).jpg"
-    }
+      "source": "https://commons.wikimedia.org/wiki/File:False_daisy_or_bhringraj_(Eclipta_prostrata)_flower.jpg"
+    },
+    "teamKnowledge": "Used for hair growth: cooked with candlenut (buah kemiri), blended, then cooked with oil.",
+    "teamKnowledgeMr": "Digunakan untuk menggalakkan pertumbuhan rambut: dimasak bersama buah kemiri, dikisar, kemudian dimasak dengan minyak.",
+    "sharedBy": "Husni"
   },
   {
     "id": 2,
-    "name": "Selasih",
-    "latin": "Ocimum spp.",
-    "category": "Leafy herbs",
-    "image": "selasih",
-    "description": "Basil-type herbs with opposite leaves and upright flower spikes. The Malaysian Herbal Monograph lists Ocimum basilicum as selasih and records its soaked seeds in folk use to settle the stomach, ease constipation and relieve headache, and for pains after childbirth. A close relative, ruku-ruku (Ocimum tenuiflorum), appears in a postnatal remedy in a medical manuscript kept on Penyengat.",
-    "englishName": "Basil",
-    "descriptionMr": "Herba sejenis kemangi dengan daun berhadapan dan jambak bunga yang tegak. Monograf Herba Malaysia mencatat Ocimum basilicum sebagai selasih, dengan bijinya yang direndam dipakai secara tradisional untuk menenangkan perut, melancarkan buang air besar, melegakan sakit kepala, dan mengatasi sakit selepas bersalin. Kerabat dekatnya, ruku-ruku (Ocimum tenuiflorum), tercatat dalam ramuan lepas bersalin pada naskhah perubatan yang tersimpan di Pulau Penyengat.",
-    "plantingDate": null,
-    "actualPhoto": null,
-    "verified": false,
-    "notes": null,
-    "reference": null,
-    "traits": null,
-    "traitsMr": null,
-    "growing": null,
-    "growingMr": null,
-    "illustration": null,
-    "hotspots": [],
-    "traditionalUses": "In the Penyengat manuscript, ruku-ruku leaves are pounded with garlic and vinegar and applied to the body for meroyan, the low mood and restlessness that can follow childbirth. The monograph classes the seed uses as folk uses.",
-    "traditionalUsesMr": "Dalam naskhah Penyengat, daun ruku-ruku ditumbuk dengan bawang putih dan cuka lalu dibedak pada badan untuk meroyan, iaitu murung dan resah yang boleh berlaku lepas bersalin. Monograf menggolongkan penggunaan biji sebagai penggunaan tradisional.",
-    "references": [
-      {
-        "name": "Malaysian Herbal Monograph: Selasih leaves",
-        "url": "https://globinmed.com/?p=28125"
-      },
-      {
-        "name": "Penyengat medical manuscript study, Jumantara (2024)",
-        "url": "https://ejournal.perpusnas.go.id/jm/article/download/5108/1420"
-      }
-    ]
-  },
-  {
-    "id": 3,
-    "name": "Kumis Kucing",
-    "latin": "Orthosiphon aristatus",
-    "category": "Flowering plants",
-    "image": "kumis",
-    "description": "The long stamens of its flowers look like a cat’s whiskers, hence kumis kucing in Indonesia and misai kucing in Malaysia. Dried leaves are brewed as “Java tea”, and in Malaysia the tea is traditionally drunk for kidney stones, urinary complaints and diabetes (Ashraf et al., 2018). A rat study found a diuretic effect weaker than standard drugs and advised care because kidney enzymes rose slightly.",
-    "englishName": "Cat’s whiskers",
-    "descriptionMr": "Benang sari bunganya yang panjang menyerupai misai kucing; di Malaysia tanaman ini dipanggil misai kucing. Daun keringnya direbus sebagai “teh Jawa”, dan di Malaysia teh ini secara tradisional diminum untuk batu karang, penyakit saluran kencing, dan kencing manis (Ashraf et al., 2018). Kajian pada tikus mendapati kesan diuretiknya lebih lemah daripada ubat piawai dan menasihatkan berhati-hati kerana enzim buah pinggang naik sedikit.",
-    "plantingDate": null,
-    "actualPhoto": null,
-    "verified": false,
-    "notes": null,
-    "reference": {
-      "name": "NParks Flora & Fauna Web",
-      "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2285"
-    },
-    "traits": "Opposite toothed leaves; flowers with prominent long stamens.",
-    "traitsMr": "Daun berhadapan bertepi bergerigi; bunga berbenang sari panjang.",
-    "growing": "Full sun to partial shade; moist, well-drained soil.",
-    "growingMr": "Matahari penuh hingga teduh separuh; tanah lembap dengan saliran baik.",
-    "illustration": "kumis",
-    "hotspots": [
-      {
-        "x": 49,
-        "y": 26,
-        "label": "Flowers",
-        "labelMr": "Bunga",
-        "text": "Long stamens extend from the flower.",
-        "textMr": "Benang sari panjang terjulur keluar dari bunga."
-      },
-      {
-        "x": 27,
-        "y": 66,
-        "label": "Leaves",
-        "labelMr": "Daun",
-        "text": "Opposite leaves with toothed margins.",
-        "textMr": "Daun berhadapan bertepi bergerigi."
-      }
-    ],
-    "traditionalUses": "Both the white-flowered and purple-flowered forms are used. Anyone with kidney disease should ask a doctor first.",
-    "traditionalUsesMr": "Bunga putih mahupun ungu sama-sama dipakai. Orang yang ada penyakit buah pinggang eloklah bertanya doktor dulu.",
-    "references": [
-      {
-        "name": "Ashraf et al. (2018), review of Orthosiphon stamineus",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6142889"
-      },
-      {
-        "name": "Review of misai kucing, Malaysian Applied Biology (2024)",
-        "url": "https://jms.mabjournal.com/index.php/mab/article/download/2774/891/6700"
-      },
-      {
-        "name": "Diuretic study, Journal of Ethnopharmacology (2009)",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/19375494/"
-      }
-    ],
-    "photo": "photos/kumis-kucing.webp",
-    "photoType": "photo",
-    "photoCredit": {
-      "author": "Jeevan Jose, Kerala, India",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "cropped": true,
-      "source": "https://commons.wikimedia.org/wiki/File:Orthosiphon_aristatus_in_Kadavoor.jpg"
-    }
-  },
-  {
-    "id": 4,
-    "name": "Jintan",
-    "latin": "",
-    "category": "To be identified",
-    "image": null,
-    "description": "“Jintan” can refer to several seed spices, so the garden’s plant is not yet confirmed. One is jintan hitam (Nigella sativa), which a medical manuscript from Pulau Penyengat names in a remedy for meroyan, a postnatal condition of low mood and restlessness. In Java and Sumatra, “daun jinten” is also a name for bangun-bangun (Coleus amboinicus).",
-    "englishName": "",
-    "descriptionMr": "“Jintan” boleh merujuk beberapa rempah berbiji, jadi jenis yang ada di kebun belum dipastikan. Salah satunya jintan hitam (Nigella sativa), yang disebut dalam naskhah perubatan Pulau Penyengat sebagai bahagian ramuan untuk meroyan, iaitu gangguan lepas bersalin berupa murung dan resah. Di Jawa dan Sumatera, “daun jintan” juga nama lain bagi bangun-bangun (Coleus amboinicus).",
-    "plantingDate": null,
-    "actualPhoto": null,
-    "verified": false,
-    "notes": null,
-    "reference": null,
-    "traits": null,
-    "traitsMr": null,
-    "growing": null,
-    "growingMr": null,
-    "illustration": null,
-    "hotspots": [],
-    "traditionalUses": "The manuscript recipe pairs jintan hitam with turmeric rhizome (ibu kunyit) and kasturi. The scholars who transcribed it found no research showing that the remedy works for meroyan.",
-    "traditionalUsesMr": "Resipi dalam naskhah memasangkan jintan hitam dengan rimpang kunyit (ibu kunyit) dan kasturi. Penyelidik yang menyalin naskhah itu tak menjumpai kajian yang membuktikan ramuan itu berkesan untuk meroyan.",
-    "references": [
-      {
-        "name": "Penyengat medical manuscript study, Jumantara (2024)",
-        "url": "https://ejournal.perpusnas.go.id/jm/article/download/5108/1420"
-      },
-      {
-        "name": "Malaysian Herbal Monograph note on Coleus amboinicus names",
-        "url": "https://globinmed.com/?p=24709"
-      }
-    ]
-  },
-  {
-    "id": 5,
-    "name": "Jarak",
-    "latin": "",
-    "category": "To be identified",
-    "image": null,
-    "description": "“Jarak” can mean castor (Ricinus communis) or physic nut (Jatropha curcas, jarak pagar), so the garden’s species is not yet confirmed. Jatropha leaves are among the five plants most often used by Malay practitioners in Peninsular Malaysia for bertungku, a postnatal compress made with heated stones lined with leaves (FRIM, 2025). The seeds of both plants are poisonous: as few as three Jatropha seeds can cause poisoning, so no part should be eaten.",
-    "englishName": "",
-    "descriptionMr": "“Jarak” boleh bermakna jarak kepyar (Ricinus communis) atau jarak pagar (Jatropha curcas), jadi jenis di kebun belum dipastikan. Daun jarak pagar tergolong antara lima tanaman yang paling kerap dipakai pengamal Melayu di Semenanjung Malaysia untuk bertungku, iaitu tungku lepas bersalin dengan batu panas beralas daun (FRIM, 2025). Biji kedua-dua tanaman ini beracun: tiga biji jarak pagar saja dah boleh menyebabkan keracunan, jadi tak ada bahagian yang boleh dimakan.",
-    "plantingDate": null,
-    "actualPhoto": null,
-    "verified": false,
-    "notes": null,
-    "reference": null,
-    "traits": null,
-    "traitsMr": null,
-    "growing": null,
-    "growingMr": null,
-    "illustration": null,
-    "hotspots": [],
-    "traditionalUses": "Leaves are laid over the heated stones, alone or with other leaves such as mengkudu and pandan. Older records, partly after Burkill (1935), mention leaves applied to wounds and itching, and cooked leaves applied to bruises.",
-    "traditionalUsesMr": "Daun diletakkan di atas batu panas, sendirian atau bersama daun lain seperti mengkudu dan pandan. Catatan lama, sebahagiannya berdasarkan Burkill (1935), menyebut daun yang dilekatkan pada luka dan gatal, serta daun yang dimasak lalu dilekatkan pada lebam.",
-    "references": [
-      {
-        "name": "FRIM, bertungku and Malay practitioners (2025)",
-        "url": "https://jtfs.frim.gov.my/jtfs/article/download/3280/2002/5000"
-      },
-      {
-        "name": "Hospital Authority (Hong Kong): Jatropha curcas toxicity",
-        "url": "https://www3.ha.org.hk/toxicplant/en/jatropha_curcas.html"
-      },
-      {
-        "name": "Jatropha curcas uses, after Burkill (1935)",
-        "url": "https://publication.plazi.org/GgServer/html/03A65761F2038B406279FCF16DDBB43D"
-      }
-    ],
-    "photo": "photos/jarak.webp",
-    "photoType": "photo",
-    "photoCredit": {
-      "author": "Alvesgaspar",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "cropped": true,
-      "source": "https://commons.wikimedia.org/wiki/File:Ricinus_March_2010-1.jpg"
-    }
-  },
-  {
-    "id": 6,
     "name": "Daun Hati-Hati",
-    "latin": "",
-    "category": "To be identified",
+    "latin": "Coleus scutellarioides",
     "image": null,
-    "description": "A local name still to be confirmed with the garden’s growers. Malaysian and Sumatran plant-name lists give “hati-hati” as another name for Coleus amboinicus, the plant called bangun-bangun elsewhere on this list, so the two entries may turn out to be the same plant.",
-    "englishName": "",
-    "descriptionMr": "Nama tempatan yang masih perlu disahkan bersama penanam kebun. Senarai nama tumbuhan Malaysia dan Sumatera mencatat “hati-hati” sebagai nama lain Coleus amboinicus, tanaman yang dalam senarai ini disebut bangun-bangun, jadi kedua-dua entri ini mungkin rupanya tanaman yang sama.",
-    "plantingDate": null,
+    "description": "A herb with soft, scalloped leaves in shades of green, red and purple, called hati-hati in the Malay world. The name is used for more than one plant, and some plant-name lists give it for Coleus amboinicus (bangun-bangun), a separate plant in our garden; the photo shown here is Coleus scutellarioides.",
+    "englishName": "Coleus",
+    "descriptionMr": "Herba berdaun lembut dan beralun dalam warna hijau, merah dan ungu, dipanggil hati-hati dalam dunia Melayu. Nama ini dipakai untuk lebih daripada satu tanaman, dan sesetengah senarai nama tumbuhan menyebutnya untuk Coleus amboinicus (bangun-bangun), tanaman berasingan di kebun kami; gambar yang ditunjukkan di sini ialah Coleus scutellarioides.",
+    "plantingDate": "2026-12-20",
     "actualPhoto": null,
-    "verified": false,
+    "verified": true,
     "notes": null,
     "reference": null,
     "traits": null,
@@ -241,12 +64,7 @@
     "hotspots": [],
     "traditionalUses": null,
     "traditionalUsesMr": null,
-    "references": [
-      {
-        "name": "Malaysian Herbal Monograph note on Coleus amboinicus names",
-        "url": "https://globinmed.com/?p=24709"
-      }
-    ],
+    "references": [],
     "photo": "photos/daun-hati-hati.webp",
     "photoType": "photo",
     "photoCredit": {
@@ -255,279 +73,22 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/",
       "cropped": false,
       "source": "https://commons.wikimedia.org/wiki/File:Starr-130312-2444-Plectranthus_scutellarioides-leaves_purple_cream_and_green-Pali_o_Waipio_Huelo-Maui_(24580528603).jpg"
-    }
-  },
-  {
-    "id": 7,
-    "name": "Bunge Melati",
-    "latin": "Jasminum spp.",
-    "category": "Flowering plants",
-    "image": "melati",
-    "description": "Jasmine (melati) is grown for its white, strongly scented flowers, which in Malaysia are sold as garlands and worn in the hair. Across the Malay Archipelago, PROSEA records bruised flowers or leaf poultices applied to the breast to dry up milk, flower infusions for chest complaints, and leaf poultices for ulcers and skin problems. Jasminum sambac is also listed for headache and joint pain.",
-    "englishName": "Jasmine",
-    "descriptionMr": "Melati ditanam kerana bunganya yang putih dan sangat wangi; di Malaysia bunganya dirangkai jadi untaian dan dipakai di rambut. PROSEA mencatat bahawa di Nusantara bunga yang dilumatkan atau tapal daun dilekatkan pada payudara untuk menghentikan susu ibu, air seduhan bunga dipakai untuk sakit dada, dan tapal daun untuk bisul serta masalah kulit. Jasminum sambac juga dicatat untuk sakit kepala dan sakit sendi.",
-    "plantingDate": null,
-    "actualPhoto": null,
-    "verified": false,
-    "notes": null,
-    "reference": null,
-    "traits": null,
-    "traitsMr": null,
-    "growing": null,
-    "growingMr": null,
-    "illustration": null,
-    "hotspots": [],
-    "traditionalUses": "Malay confinement care values jasmine leaves for warming the body after childbirth, as summarised in FRIM’s 2025 study of bertungku.",
-    "traditionalUsesMr": "Penjagaan pantang Melayu menghargai daun melati untuk menghangatkan badan lepas bersalin, sebagaimana yang diringkaskan dalam kajian FRIM 2025 tentang bertungku.",
-    "references": [
-      {
-        "name": "PROSEA: Jasminum",
-        "url": "https://uses.plantnet-project.org/en/Jasminum_(PROSEA)"
-      },
-      {
-        "name": "FRIM, bertungku and Malay practitioners (2025)",
-        "url": "https://jtfs.frim.gov.my/jtfs/article/download/3280/2002/5000"
-      }
-    ],
-    "photo": "photos/melati.webp",
-    "photoType": "photo",
-    "photoCredit": {
-      "author": "Habib M’henni",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "cropped": false,
-      "source": "https://commons.wikimedia.org/wiki/File:Arabian_jasmin,_Tunisia_2010.jpg"
-    }
-  },
-  {
-    "id": 8,
-    "name": "Temu Kunci",
-    "latin": "Boesenbergia rotunda",
-    "category": "Rhizomes",
-    "image": "temu-kunci",
-    "description": "Fingerroot is a ginger-family herb with a cluster of finger-shaped rhizomes. In Malay and Indonesian practice the fresh rhizome goes into tonics for women after childbirth and is taken for the stomach, and it also flavours curries and soups. Reviews list further folk uses for stomach ache, indigestion, wind and muscle pain.",
-    "englishName": "Fingerroot",
-    "descriptionMr": "Temu kunci ialah herba keluarga halia dengan rimpang memanjang seperti jari yang tumbuh berumpun. Dalam amalan Melayu dan Indonesia, rimpang segarnya dipakai dalam ramuan penguat bagi perempuan lepas bersalin dan sebagai ubat perut, serta sebagai perencah kari dan sup. Tinjauan pustaka mencatat kegunaan tradisional lain untuk sakit perut, gangguan penghadaman, kembung, dan lenguh otot.",
-    "plantingDate": null,
-    "actualPhoto": null,
-    "verified": false,
-    "notes": null,
-    "reference": null,
-    "traits": null,
-    "traitsMr": null,
-    "growing": null,
-    "growingMr": null,
-    "illustration": null,
-    "hotspots": [],
-    "traditionalUses": "The fresh rhizome is the part used. In Indonesia it is an ingredient of jamu tonics for women after childbirth.",
-    "traditionalUsesMr": "Bahagian yang dipakai ialah rimpang segar. Di Indonesia rimpang ini jadi bahan jamu penguat untuk perempuan lepas bersalin.",
-    "references": [
-      {
-        "name": "Malaysian Journal of Science (2020)",
-        "url": "https://jupidi.um.edu.my/index.php/MJS/article/download/17799/11776/54395"
-      },
-      {
-        "name": "Review of Boesenbergia rotunda, PubMed Central",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3519102"
-      }
-    ],
-    "photo": "photos/temu-kunci.webp",
-    "photoType": "photo",
-    "photoCredit": {
-      "author": "Kembangraps",
-      "license": "public domain",
-      "licenseUrl": null,
-      "cropped": false,
-      "source": "https://commons.wikimedia.org/wiki/File:Temu_kunci.png"
-    }
-  },
-  {
-    "id": 9,
-    "name": "Bonglai",
-    "latin": "Zingiber montanum",
-    "category": "Rhizomes",
-    "image": null,
-    "description": "A ginger-family plant with strongly scented, sharp-tasting yellow rhizomes. The Malaysian Herbal Monograph, citing Burkill and Perry, records the rhizome for fever and intestinal complaints, its juice for boils, the crushed rhizome on the head for headache, and a spirit-based lotion for joint pain and bruises. The plant is also applied to the whole body after childbirth, and the boiled leaves are drunk for stomach pain.",
-    "englishName": "Bangle",
-    "descriptionMr": "Tanaman keluarga halia dengan rimpang kuning yang sangat berbau dan rasanya pedas. Monograf Herba Malaysia, merujuk Burkill dan Perry, mencatat rimpangnya untuk demam dan gangguan usus, sarinya untuk bisul, rimpang yang dilumatkan di kepala untuk sakit kepala, serta losyen berasas arak untuk sakit sendi dan lebam. Tanaman ini juga dibalurkan ke seluruh badan lepas bersalin, dan air rebusan daunnya diminum untuk sakit perut.",
-    "plantingDate": null,
-    "actualPhoto": null,
-    "verified": false,
-    "notes": null,
-    "reference": null,
-    "traits": null,
-    "traitsMr": null,
-    "growing": null,
-    "growingMr": null,
-    "illustration": null,
-    "hotspots": [],
-    "traditionalUses": "The monograph describes these as folk uses that are not supported by experimental or clinical data.",
-    "traditionalUsesMr": "Monograf menerangkan semua ini sebagai kegunaan tradisional yang tak disokong data uji kaji atau klinikal.",
-    "references": [
-      {
-        "name": "Malaysian Herbal Monograph: Bongelai rhizome",
-        "url": "https://globinmed.com/medicinal_herbs/zingiber-montanum-j-koenig-link-ex-a-dietr"
-      }
-    ],
-    "photo": "photos/bonglai.webp",
-    "photoType": "photo",
-    "photoCredit": {
-      "author": "Benoit Blanchard",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "cropped": true,
-      "source": "https://commons.wikimedia.org/wiki/File:Banglai_Feuilles_et_Fleurs_3890.jpg"
-    }
-  },
-  {
-    "id": 10,
-    "name": "Gingseng",
-    "latin": "",
-    "category": "To be identified",
-    "image": null,
-    "description": "A local spelling of “ginseng” from the garden list; the species is not confirmed. In Indonesia “ginseng Jawa” is Talinum paniculatum, a leafy plant with a swollen root that is sold in markets as a vegetable and taken as a general tonic and to support milk flow in nursing mothers. It is not related to true ginseng (Panax), which belongs to a different family.",
-    "englishName": "",
-    "descriptionMr": "Ejaan tempatan “ginseng” daripada senarai kebun; jenisnya belum dipastikan. Di Indonesia “ginseng Jawa” ialah Talinum paniculatum, tanaman berdaun dengan akar membengkak yang dijual di pasar sebagai sayur dan diminum sebagai penyegar badan serta untuk melancarkan susu ibu. Tanaman ini tak berkerabat dengan ginseng sebenar (Panax) yang datang daripada famili berbeza.",
-    "plantingDate": null,
-    "actualPhoto": null,
-    "verified": false,
-    "notes": null,
-    "reference": null,
-    "traits": null,
-    "traitsMr": null,
-    "growing": null,
-    "growingMr": null,
-    "illustration": null,
-    "hotspots": [],
-    "traditionalUses": "Leaves are eaten as a vegetable or lalap. Scientific evidence for specific effects is still limited.",
-    "traditionalUsesMr": "Daunnya dimakan sebagai sayur atau ulam. Bukti saintifik untuk khasiat tertentu masih terhad.",
-    "references": [
-      {
-        "name": "Silalahi (2022), Talinum paniculatum, Pro-Life",
-        "url": "https://core.ac.uk/download/524961953.pdf"
-      },
-      {
-        "name": "Linardi et al., Javanese ginseng study",
-        "url": "https://ejournal.uki.ac.id/index.php/edumatsains/article/download/3331/2150/13236"
-      }
-    ],
-    "photo": "photos/gingseng.webp",
-    "photoType": "photo",
-    "photoCredit": {
-      "author": "SAplants",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "cropped": true,
-      "source": "https://commons.wikimedia.org/wiki/File:Talinum_paniculatum_5Dsr_7057.jpg"
-    }
-  },
-  {
-    "id": 11,
-    "name": "Daun Kari",
-    "latin": "Murraya koenigii",
-    "category": "Leafy herbs",
-    "image": "kari",
-    "description": "Curry leaf is a small tree with aromatic compound leaves used in Malay, South Asian and Southeast Asian cooking. Malaysian traditional practitioners use the leaves for people with diabetes who also have kidney trouble (Journal of Ethnopharmacology, 2011), and Department of Agriculture notes list indigestion, constipation, insect bites and swellings.",
-    "englishName": "Curry leaf",
-    "descriptionMr": "Daun kari datang daripada pokok kecil dengan daun majmuk yang wangi dan dipakai dalam masakan Melayu, Asia Selatan, dan Asia Tenggara. Pengamal tradisional di Malaysia memakai daunnya bagi penghidap kencing manis yang juga ada masalah buah pinggang (Journal of Ethnopharmacology, 2011), dan catatan Jabatan Pertanian menyebut kegunaan untuk gangguan penghadaman, sembelit, gigitan serangga, dan bengkak.",
-    "plantingDate": null,
-    "actualPhoto": null,
-    "verified": false,
-    "notes": null,
-    "reference": null,
-    "traits": null,
-    "traitsMr": null,
-    "growing": null,
-    "growingMr": null,
-    "illustration": null,
-    "hotspots": [],
-    "traditionalUses": "Fresh leaves are used, in cooking and in home remedies. Malaysia has a published herbal monograph for the leaves.",
-    "traditionalUsesMr": "Daun segar dipakai, untuk masakan mahupun ramuan rumah. Malaysia ada monograf herba yang diterbitkan untuk daun ini.",
-    "references": [
-      {
-        "name": "Journal of Ethnopharmacology (2011)",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/21354289/"
-      },
-      {
-        "name": "Malaysian Department of Agriculture notes, via GlobinMed",
-        "url": "https://globinmed.com/?p=24831"
-      }
-    ],
-    "photo": "photos/daun-kari.webp",
-    "photoType": "photo",
-    "photoCredit": {
-      "author": "Rantingsteve",
-      "license": "public domain",
-      "licenseUrl": null,
-      "cropped": false,
-      "source": "https://commons.wikimedia.org/wiki/File:Curry_Trees.jpg"
-    }
-  },
-  {
-    "id": 12,
-    "name": "Daun Pandan",
-    "latin": "Pandanus amaryllifolius",
-    "category": "Leafy herbs",
-    "image": "pandan",
-    "description": "Long, strap-shaped leaves that perfume rice, cakes and drinks. FRIM’s 2025 survey of Malay traditional practitioners lists pandan among the five plants most often used for bertungku, a postnatal compress made with heated stones lined with leaves, where its fresh scent is valued for refreshing the body. The Malaysian Herbal Monograph also records fresh leaves on the hair, as a lotion for measles, and for bathing after childbirth.",
-    "englishName": "Fragrant pandan",
-    "descriptionMr": "Daun panjang berbentuk reben yang mewangikan nasi, kuih, dan minuman. Tinjauan FRIM 2025 terhadap pengamal tradisional Melayu meletakkan pandan antara lima tanaman yang paling kerap dipakai untuk bertungku, iaitu tungku lepas bersalin dengan batu panas beralas daun, dan baunya dihargai kerana menyegarkan badan. Monograf Herba Malaysia juga mencatat daun segar untuk rambut, sebagai losyen untuk campak, dan untuk mandi lepas bersalin.",
-    "plantingDate": null,
-    "actualPhoto": null,
-    "verified": false,
-    "notes": null,
-    "reference": {
-      "name": "NParks Flora & Fauna Web",
-      "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2299"
     },
-    "traits": "Long, fragrant strap-shaped leaves arranged in a rosette.",
-    "traitsMr": "Daun panjang berbau wangi berbentuk reben dan tersusun roset.",
-    "growing": "Full sun or partial shade; moderate to ample water.",
-    "growingMr": "Matahari penuh atau teduh separuh; air sederhana hingga banyak.",
-    "illustration": "pandan",
-    "hotspots": [
-      {
-        "x": 48,
-        "y": 33,
-        "label": "Leaves",
-        "labelMr": "Daun",
-        "text": "Long strap-like leaves are the recognisable feature.",
-        "textMr": "Daun panjang seperti reben ialah ciri yang mudah dikenali."
-      },
-      {
-        "x": 53,
-        "y": 87,
-        "label": "Base",
-        "labelMr": "Pangkal",
-        "text": "Leaves emerge from the lower plant in a clustered arrangement.",
-        "textMr": "Daun keluar dari pangkal dalam susunan berkelompok."
-      }
-    ],
-    "traditionalUses": "Leaves are used most; the monograph also lists the roots.",
-    "traditionalUsesMr": "Yang paling kerap dipakai ialah daun; monograf juga menyenaraikan akarnya.",
-    "references": [
-      {
-        "name": "FRIM, bertungku and Malay practitioners (2025)",
-        "url": "https://jtfs.frim.gov.my/jtfs/article/download/3280/2002/5000"
-      },
-      {
-        "name": "GlobinMed: Pandanus amaryllifolius",
-        "url": "https://globinmed.com/?p=30431"
-      }
-    ]
+    "teamKnowledge": "Used for stomach ache, bloating and constipation. The leaves are boiled and the water is drunk twice a day.",
+    "teamKnowledgeMr": "Digunakan untuk sakit perut, kembung perut dan sembelit. Daunnya direbus dan airnya diminum dua kali sehari.",
+    "sharedBy": null
   },
   {
-    "id": 13,
-    "name": "Daun Amben",
-    "latin": "",
-    "category": "To be identified",
+    "id": 3,
+    "name": "Daun Sireh",
+    "latin": "Piper betle",
     "image": null,
-    "description": "A local name from the Gedung Tabib planting list. No published botanical record of this name has been found yet, so it will be identified with local growers, using a labelled specimen, before a scientific name or any uses are added.",
-    "englishName": "",
-    "descriptionMr": "Nama tempatan daripada senarai penanaman Gedung Tabib. Belum jumpa catatan botani yang diterbitkan untuk nama ini, jadi ia akan dikenal pasti bersama penanam setempat dengan spesimen berlabel sebelum nama saintifik atau kegunaannya dicatat.",
-    "plantingDate": null,
+    "description": "A climbing vine with glossy, heart-shaped leaves. Sireh has an important place in Malay culture: the leaves are offered to guests, used in wedding and welcoming customs, and traditionally chewed with areca nut and lime (menyirih). Our team mentions both red sireh and ordinary sireh; the photo shows ordinary sireh (Piper betle). Health agencies link chewing betel quid, made with areca nut, lime or tobacco, to oral cancer.",
+    "englishName": "Betel",
+    "descriptionMr": "Pokok menjalar berdaun berkilat berbentuk hati. Sireh mempunyai tempat penting dalam budaya Melayu: daunnya dihidangkan kepada tetamu, digunakan dalam adat perkahwinan dan adat menyambut tetamu, serta secara tradisi dikunyah bersama pinang dan kapur (menyirih). Pasukan kami menyebut sireh merah dan sireh biasa; gambar yang ditunjukkan ialah sireh biasa (Piper betle). Agensi kesihatan mengaitkan kunyahan sireh pinang, yang dibuat daripada pinang, kapur atau tembakau, dengan kanser mulut.",
+    "plantingDate": "2026-12-20",
     "actualPhoto": null,
-    "verified": false,
+    "verified": true,
     "notes": null,
     "reference": null,
     "traits": null,
@@ -538,244 +99,31 @@
     "hotspots": [],
     "traditionalUses": null,
     "traditionalUsesMr": null,
-    "references": []
-  },
-  {
-    "id": 14,
-    "name": "Pucuk Mak Dare",
-    "latin": "",
-    "category": "To be identified",
-    "image": null,
-    "description": "A regional plant name from the planting list. No published botanical record of this name has been found yet, so it will be identified with local growers, using a labelled specimen, before a scientific name or any uses are added.",
-    "englishName": "",
-    "descriptionMr": "Nama daerah daripada senarai penanaman. Belum jumpa catatan botani yang diterbitkan untuk nama ini, jadi ia akan dikenal pasti bersama penanam setempat dengan spesimen berlabel sebelum nama saintifik atau kegunaannya dicatat.",
-    "plantingDate": null,
-    "actualPhoto": null,
-    "verified": false,
-    "notes": null,
-    "reference": null,
-    "traits": null,
-    "traitsMr": null,
-    "growing": null,
-    "growingMr": null,
-    "illustration": null,
-    "hotspots": [],
-    "traditionalUses": null,
-    "traditionalUsesMr": null,
-    "references": []
-  },
-  {
-    "id": 15,
-    "name": "Kunyit",
-    "latin": "Curcuma longa",
-    "category": "Rhizomes",
-    "image": "kunyit",
-    "description": "Turmeric has broad leaves and an orange-yellow rhizome. FRIM’s 2025 survey counts turmeric leaf among the five plants Malay practitioners most often use for bertungku, and turmeric rhizome drinks are part of confinement care among Malays in Johor and Negeri Sembilan. A manuscript kept on Penyengat, said to be Raja Ahmad Tabib’s pocketbook, uses ibu kunyit (the main rhizome) in remedies for meroyan and for absent menstruation.",
-    "englishName": "Turmeric",
-    "descriptionMr": "Kunyit berdaun lebar dengan rimpang berwarna jingga kekuningan. Tinjauan FRIM 2025 mencatat daun kunyit sebagai satu daripada lima tanaman yang paling kerap dipakai pengamal Melayu untuk bertungku, dan minuman daripada rimpang kunyit menjadi sebahagian penjagaan pantang dalam kalangan Melayu di Johor dan Negeri Sembilan. Sebuah naskhah yang tersimpan di Penyengat, yang disebut sebagai buku saku Raja Ahmad Tabib, memakai ibu kunyit (rimpang induk) dalam ramuan untuk meroyan dan untuk haid yang tak keluar.",
-    "plantingDate": null,
-    "actualPhoto": null,
-    "verified": false,
-    "notes": null,
-    "reference": {
-      "name": "NParks Flora & Fauna Web",
-      "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/9/1904"
-    },
-    "traits": "A robust herb with broad leaves and orange-yellow underground rhizomes.",
-    "traitsMr": "Herba berdaun lebar dengan rimpang bawah tanah berwarna jingga kekuningan.",
-    "growing": "Fertile, well-drained soil; avoid waterlogging.",
-    "growingMr": "Tanah subur dengan saliran baik; elakkan air bertakung.",
-    "illustration": "kunyit",
-    "hotspots": [
-      {
-        "x": 22,
-        "y": 22,
-        "label": "Leaves",
-        "labelMr": "Daun",
-        "text": "Broad leaves grow above ground from the shoots.",
-        "textMr": "Daun lebar tumbuh di atas tanah dari pucuk."
-      },
-      {
-        "x": 56,
-        "y": 84,
-        "label": "Rhizome",
-        "labelMr": "Rimpang",
-        "text": "An underground stem with a recognisable golden colour.",
-        "textMr": "Batang bawah tanah berwarna keemasan yang khas."
-      }
-    ],
-    "traditionalUses": "In the manuscript the rhizome is pounded for its juice or ground into mixtures; in bertungku the leaves line the heated stones.",
-    "traditionalUsesMr": "Dalam naskhah, rimpang ditumbuk untuk diambil airnya atau dikisar jadi adunan; pada bertungku, daunnya dipakai sebagai alas batu panas.",
-    "references": [
-      {
-        "name": "FRIM, bertungku and Malay practitioners (2025)",
-        "url": "https://jtfs.frim.gov.my/jtfs/article/download/3280/2002/5000"
-      },
-      {
-        "name": "Penyengat medical manuscript study, Jumantara (2024)",
-        "url": "https://ejournal.perpusnas.go.id/jm/article/download/5108/1420"
-      },
-      {
-        "name": "Postpartum plants study, Universiti Malaysia Sabah",
-        "url": "https://jurcon.ums.edu.my/ojums/index.php/bijb/article/view/5979/3934"
-      }
-    ]
-  },
-  {
-    "id": 16,
-    "name": "Jahe",
-    "latin": "Zingiber officinale",
-    "category": "Rhizomes",
-    "image": "jahe",
-    "description": "Ginger has narrow leaves and a pungent rhizome. Malay confinement care treats ginger as a “hot” plant that warms the body and supports circulation (FRIM, 2025), and in Johor and Negeri Sembilan ginger is ground into hot drinks after childbirth. The rhizome is also taken in Malaysia as a carminative for wind, and a study of a Malay medical manuscript discusses ginger’s place in Malay medicine.",
-    "englishName": "Ginger",
-    "descriptionMr": "Jahe berdaun sempit dengan rimpang yang pedas. Penjagaan pantang Melayu menggolongkan jahe sebagai tanaman “panas” yang menghangatkan badan dan melancarkan peredaran darah (FRIM, 2025), dan di Johor serta Negeri Sembilan jahe dikisar jadi minuman panas lepas bersalin. Di Malaysia rimpangnya juga diminum untuk mengatasi kembung, dan sebuah kajian naskhah perubatan Melayu membincangkan kedudukan jahe dalam perubatan Melayu.",
-    "plantingDate": null,
-    "actualPhoto": null,
-    "verified": false,
-    "notes": null,
-    "reference": {
-      "name": "NParks Flora & Fauna Web",
-      "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/5/2573"
-    },
-    "traits": "Slender upright shoots and branched underground rhizomes.",
-    "traitsMr": "Pucuk tegak ramping dan rimpang bawah tanah yang bercabang.",
-    "growing": "Full sun or partial shade; moderate water.",
-    "growingMr": "Matahari penuh atau teduh separuh; air sederhana.",
-    "illustration": "jahe",
-    "hotspots": [
-      {
-        "x": 28,
-        "y": 22,
-        "label": "Leaves & shoots",
-        "labelMr": "Daun dan pucuk",
-        "text": "Narrow leaves grow along the upright shoots.",
-        "textMr": "Daun sempit tumbuh sepanjang pucuk yang tegak."
-      },
-      {
-        "x": 54,
-        "y": 78,
-        "label": "Rhizome",
-        "labelMr": "Rimpang",
-        "text": "Branched underground stems give ginger its familiar form.",
-        "textMr": "Batang bawah tanah bercabang membentuk rimpang jahe."
-      }
-    ],
-    "traditionalUses": "The rhizome is ground and mixed with hot water.",
-    "traditionalUsesMr": "Rimpangnya dikisar dan dicampur dengan air panas.",
-    "references": [
-      {
-        "name": "FRIM, bertungku and Malay practitioners (2025)",
-        "url": "https://jtfs.frim.gov.my/jtfs/article/download/3280/2002/5000"
-      },
-      {
-        "name": "Postpartum plants study, Universiti Malaysia Sabah",
-        "url": "https://jurcon.ums.edu.my/ojums/index.php/bijb/article/view/5979/3934"
-      },
-      {
-        "name": "Int. J. Mol. Sci. (2010), Malaysian ginger",
-        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2996797/"
-      },
-      {
-        "name": "Ridzuan et al. (2018), ginger in a Malay manuscript",
-        "url": "https://core.ac.uk/download/162019278.pdf"
-      }
-    ]
-  },
-  {
-    "id": 17,
-    "name": "Serai",
-    "latin": "Cymbopogon citratus",
-    "category": "Aromatic grasses",
-    "image": "serai",
-    "description": "Lemongrass grows in clumps of slender, fragrant blades with pale stalks used in Malay cooking. The Malaysian Herbal Monograph records the stalk and leaf sheath in tonics, for after childbirth, and as a preparation for kidney problems. Folk use in the Malay Peninsula also includes colds, fevers and stomach complaints, and the Ministry of Health in Kelantan lists serai leaves among the linings for bertungku (via FRIM, 2025).",
-    "englishName": "Lemongrass",
-    "descriptionMr": "Serai tumbuh berumpun dengan daun ramping berbau wangi dan pangkal batang pucat yang dipakai dalam masakan Melayu. Monograf Herba Malaysia mencatat batang dan pelepahnya dalam ramuan penguat, untuk lepas bersalin, dan sebagai ramuan untuk gangguan buah pinggang. Kegunaan tradisional di Semenanjung Tanah Melayu juga merangkumi selesema, demam, dan gangguan perut, dan Kementerian Kesihatan di Kelantan menyenaraikan daun serai sebagai alas bertungku (melalui FRIM, 2025).",
-    "plantingDate": null,
-    "actualPhoto": null,
-    "verified": false,
-    "notes": null,
-    "reference": {
-      "name": "NParks Flora & Fauna Web",
-      "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/9/1918"
-    },
-    "traits": "Clumping grass with long, slender aromatic foliage.",
-    "traitsMr": "Rumput berumpun dengan daun panjang, ramping, dan berbau wangi.",
-    "growing": "Sunny position; well-draining growing medium.",
-    "growingMr": "Tempat cerah dengan tanah yang salirannya baik.",
-    "illustration": null,
-    "hotspots": [],
-    "traditionalUses": "Stalks and leaves are used. The monograph classes these as folk uses, not supported by clinical data.",
-    "traditionalUsesMr": "Batang dan daun dipakai. Monograf menggolongkannya sebagai kegunaan tradisional yang tak disokong data klinikal.",
-    "references": [
-      {
-        "name": "Malaysian Herbal Monograph: Serai makan",
-        "url": "https://globinmed.com/?p=29557"
-      },
-      {
-        "name": "GlobinMed: Serai makan",
-        "url": "https://globinmed.com/?p=19358"
-      },
-      {
-        "name": "FRIM, bertungku and Malay practitioners (2025)",
-        "url": "https://jtfs.frim.gov.my/jtfs/article/download/3280/2002/5000"
-      }
-    ]
-  },
-  {
-    "id": 18,
-    "name": "Senduduk",
-    "latin": "Melastoma malabathricum",
-    "category": "Flowering plants",
-    "image": "senduduk",
-    "description": "A shrub with large pink-purple flowers and rough, hairy leaves, known in Riau as kenduduk. FRIM and the Malaysian Herbal Monograph record the leaves and shoot tips eaten or boiled for diarrhoea, and a decoction of leaves and roots taken by women after childbirth. PROSEA adds powdered leaf or root sprinkled on wounds, and FRIM records a root decoction for toothache.",
-    "englishName": "Singapore rhododendron",
-    "descriptionMr": "Semak berbunga besar merah muda keunguan dengan daun kasar berbulu, dikenali di Riau sebagai kenduduk. FRIM dan Monograf Herba Malaysia mencatat daun dan pucuknya dimakan atau direbus untuk cirit-birit, serta air rebusan daun dan akar yang diminum perempuan lepas bersalin. PROSEA menambah serbuk daun atau akar yang ditabur pada luka, dan FRIM mencatat air rebusan akar untuk sakit gigi.",
-    "plantingDate": null,
-    "actualPhoto": null,
-    "verified": false,
-    "notes": null,
-    "reference": null,
-    "traits": null,
-    "traitsMr": null,
-    "growing": null,
-    "growingMr": null,
-    "illustration": null,
-    "hotspots": [],
-    "traditionalUses": "FRIM also records a decoction of senduduk leaves with vinegar, ginger and bonglai for leucorrhoea.",
-    "traditionalUsesMr": "FRIM juga mencatat air rebusan daun senduduk dengan cuka, jahe, dan bonglai untuk keputihan.",
-    "references": [
-      {
-        "name": "FRIM: Senduduk",
-        "url": "https://www.forestry.gov.my/en/medicinal-plants/item/senduduk"
-      },
-      {
-        "name": "PROSEA: Melastoma malabathricum",
-        "url": "https://prosea.prota4u.org/view.aspx?id=1187"
-      }
-    ],
-    "photo": "photos/senduduk.webp",
+    "references": [],
+    "photo": "photos/sireh.webp",
     "photoType": "photo",
     "photoCredit": {
-      "author": "Vinayaraj",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Pamri",
+      "license": "public domain",
+      "licenseUrl": null,
       "cropped": false,
-      "source": "https://commons.wikimedia.org/wiki/File:Melastoma_malabathricum_blossom.jpg"
-    }
+      "source": "https://commons.wikimedia.org/wiki/File:Piper_betle_plant.jpg"
+    },
+    "teamKnowledge": "Both red sireh and ordinary sireh are used. It is said to freshen the teeth and keep them from falling out, and to give a woman’s body a pleasant scent, with many benefits for women. It is boiled, or the leaves are chewed or drunk.",
+    "teamKnowledgeMr": "Sireh merah dan sireh biasa kedua-duanya digunakan. Dikatakan menyegarkan gigi supaya tidak tanggal dan membuat badan wanita berbau harum, serta banyak manfaat untuk wanita. Direbus, atau daunnya dikunyah atau diminum.",
+    "sharedBy": null
   },
   {
-    "id": 19,
+    "id": 4,
     "name": "Inai",
     "latin": "Lawsonia inermis",
-    "category": "Flowering plants",
-    "image": "inai",
+    "image": null,
     "description": "Henna is a shrub with small fragrant flowers whose leaves are ground into a red-orange paste. In Malay weddings the paste decorates the hands and feet of the couple at Majlis Berinai, and it is also used to colour nails and hair (UiTM; Othman et al., 2021). Malay ethnobotany records it for wound care too, and FRIM found inai leaves in one bertungku prescription.",
     "englishName": "Henna",
     "descriptionMr": "Inai ialah semak berbunga kecil yang wangi, dan daunnya dikisar jadi pes merah jingga. Dalam perkahwinan Melayu, pes ini menghias tangan dan kaki pengantin pada Majlis Berinai, dan juga dipakai untuk mewarnai kuku dan rambut (UiTM; Othman et al., 2021). Etnobotani Melayu juga mencatatnya untuk merawat luka, dan FRIM menjumpai daun inai dalam satu resipi bertungku.",
-    "plantingDate": null,
+    "plantingDate": "2026-12-20",
     "actualPhoto": null,
-    "verified": false,
+    "verified": true,
     "notes": null,
     "reference": {
       "name": "NParks Flora & Fauna Web",
@@ -811,20 +159,66 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
       "cropped": false,
       "source": "https://commons.wikimedia.org/wiki/File:Lawsonia_inermis_(3709419835).jpg"
-    }
+    },
+    "teamKnowledge": "Used for stomach (gastric) pain; if it is serious, the leaves are boiled with turmeric and drunk. They can also be applied on the hands.",
+    "teamKnowledgeMr": "Digunakan untuk sakit lambung; jika sudah parah, daunnya direbus bersama kunyit dan diminum. Boleh juga dipakai pada tangan.",
+    "sharedBy": null
   },
   {
-    "id": 20,
-    "name": "Setebal",
-    "latin": "",
-    "category": "To be identified",
+    "id": 5,
+    "name": "Senduduk",
+    "latin": "Melastoma malabathricum",
     "image": null,
-    "description": "A regional plant name from the planting list. No published botanical record of this name has been found yet, so it will be identified with local growers, using a labelled specimen, before a scientific name or any uses are added.",
-    "englishName": "",
-    "descriptionMr": "Nama daerah daripada senarai penanaman. Belum jumpa catatan botani yang diterbitkan untuk nama ini, jadi ia akan dikenal pasti bersama penanam setempat dengan spesimen berlabel sebelum nama saintifik atau kegunaannya dicatat.",
-    "plantingDate": null,
+    "description": "A shrub with large pink-purple flowers and rough, hairy leaves, known in Riau as kenduduk. FRIM and the Malaysian Herbal Monograph record the leaves and shoot tips eaten or boiled for diarrhoea, and a decoction of leaves and roots taken by women after childbirth. PROSEA adds powdered leaf or root sprinkled on wounds, and FRIM records a root decoction for toothache.",
+    "englishName": "Singapore rhododendron",
+    "descriptionMr": "Semak berbunga besar merah muda keunguan dengan daun kasar berbulu, dikenali di Riau sebagai kenduduk. FRIM dan Monograf Herba Malaysia mencatat daun dan pucuknya dimakan atau direbus untuk cirit-birit, serta air rebusan daun dan akar yang diminum perempuan lepas bersalin. PROSEA menambah serbuk daun atau akar yang ditabur pada luka, dan FRIM mencatat air rebusan akar untuk sakit gigi.",
+    "plantingDate": "2026-12-20",
     "actualPhoto": null,
-    "verified": false,
+    "verified": true,
+    "notes": null,
+    "reference": null,
+    "traits": null,
+    "traitsMr": null,
+    "growing": null,
+    "growingMr": null,
+    "illustration": null,
+    "hotspots": [],
+    "traditionalUses": "FRIM also records a decoction of senduduk leaves with vinegar, ginger and bonglai for leucorrhoea.",
+    "traditionalUsesMr": "FRIM juga mencatat air rebusan daun senduduk dengan cuka, jahe, dan bonglai untuk keputihan.",
+    "references": [
+      {
+        "name": "FRIM: Senduduk",
+        "url": "https://www.forestry.gov.my/en/medicinal-plants/item/senduduk"
+      },
+      {
+        "name": "PROSEA: Melastoma malabathricum",
+        "url": "https://prosea.prota4u.org/view.aspx?id=1187"
+      }
+    ],
+    "photo": "photos/senduduk.webp",
+    "photoType": "photo",
+    "photoCredit": {
+      "author": "Vinayaraj",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "cropped": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Melastoma_malabathricum_blossom.jpg"
+    },
+    "teamKnowledge": "Used by married women to cleanse the body, together with turmeric and a little salt.",
+    "teamKnowledgeMr": "Digunakan oleh wanita yang sudah berumah tangga untuk membersihkan badan, bersama kunyit dan sedikit garam.",
+    "sharedBy": null
+  },
+  {
+    "id": 6,
+    "name": "Daun Leban",
+    "latin": "Vitex pinnata",
+    "image": null,
+    "description": "A medium-sized tree with compound leaves of three to five leaflets. Its hard timber is valued for building, including boat-making.",
+    "englishName": null,
+    "descriptionMr": "Pokok bersaiz sederhana dengan daun majmuk yang terdiri daripada tiga hingga lima anak daun. Kayunya keras dan dihargai untuk pembinaan, termasuk membuat perahu.",
+    "plantingDate": "2026-12-20",
+    "actualPhoto": null,
+    "verified": true,
     "notes": null,
     "reference": null,
     "traits": null,
@@ -835,20 +229,31 @@
     "hotspots": [],
     "traditionalUses": null,
     "traditionalUsesMr": null,
-    "references": []
+    "references": [],
+    "photo": "photos/leban.webp",
+    "photoType": "photo",
+    "photoCredit": {
+      "author": "Lannafolium",
+      "license": "CC0 (public domain)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "cropped": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Vitex_pinnata_4_-_Chiang_Mai.jpg"
+    },
+    "teamKnowledge": "Used for dengue fever: the leaves are boiled. Its trunk is used to make sampan (small boats).",
+    "teamKnowledgeMr": "Digunakan untuk demam denggi: daunnya direbus. Batangnya digunakan untuk membuat sampan.",
+    "sharedBy": null
   },
   {
-    "id": 21,
-    "name": "Kunyit Putih",
-    "latin": "",
-    "category": "To be identified",
+    "id": 7,
+    "name": "Daun Sambiloto",
+    "latin": "Andrographis paniculata",
     "image": null,
-    "description": "Several related rhizome plants can be called white turmeric, so the garden’s plant needs confirming. One plant that carries this name in Malay-world records is Curcuma zedoaria (temu putih). PROSEA records its rhizome chewed against bad breath and a decoction drunk for stomach-ache, indigestion and colds, and Malay traditional claims list the rhizome decoction as a tonic and for indigestion.",
-    "englishName": "White turmeric",
-    "descriptionMr": "Beberapa tanaman rimpang yang berkerabat boleh disebut kunyit putih, jadi tanaman di kebun perlu disahkan. Salah satu yang memakai nama ini dalam catatan dunia Melayu ialah Curcuma zedoaria (temu putih). PROSEA mencatat rimpangnya dikunyah untuk bau mulut dan air rebusannya diminum untuk sakit perut, gangguan penghadaman, dan selesema, manakala tuntutan tradisional Melayu menyenaraikan air rebusan rimpang sebagai penguat dan untuk gangguan penghadaman.",
-    "plantingDate": null,
+    "description": "An upright, branching herb with narrow leaves and small white flowers marked with purple. Every part is extremely bitter, which is why it is often called the “king of bitters”. It is widely grown in Southeast Asia and used in traditional jamu and herbal teas.",
+    "englishName": "King of bitters",
+    "descriptionMr": "Herba tegak dan bercabang dengan daun sempit dan bunga putih kecil berjalur ungu. Setiap bahagiannya sangat pahit, sebab itu sering digelar “raja segala pahit”. Ia ditanam meluas di Asia Tenggara dan digunakan dalam jamu serta teh herba tradisional.",
+    "plantingDate": "2026-12-20",
     "actualPhoto": null,
-    "verified": false,
+    "verified": true,
     "notes": null,
     "reference": null,
     "traits": null,
@@ -857,40 +262,33 @@
     "growingMr": null,
     "illustration": null,
     "hotspots": [],
-    "traditionalUses": "The rhizome is boiled as a decoction.",
-    "traditionalUsesMr": "Rimpangnya direbus jadi air rebusan.",
-    "references": [
-      {
-        "name": "PROSEA: Curcuma zedoaria",
-        "url": "https://prosea.prota4u.org/view.aspx?id=205"
-      },
-      {
-        "name": "Malaysian traditional claims, BMC Complementary Medicine (2014)",
-        "url": "https://bmccomplementmedtherapies.biomedcentral.com/articles/10.1186/1472-6882-14-492/tables/2"
-      }
-    ],
-    "photo": "photos/kunyit-putih.webp",
-    "photoType": "illustration",
+    "traditionalUses": null,
+    "traditionalUsesMr": null,
+    "references": [],
+    "photo": "photos/sambiloto.webp",
+    "photoType": "photo",
     "photoCredit": {
-      "author": "Franz Eugen Köhler, Köhler’s Medizinal-Pflanzen",
-      "license": "public domain",
-      "licenseUrl": null,
+      "author": "J.M.Garg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "cropped": false,
-      "source": "https://commons.wikimedia.org/wiki/File:Curcuma_zedoaria_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-048.jpg"
-    }
+      "source": "https://commons.wikimedia.org/wiki/File:Andrographis_paniculata_(Kalpa)_in_Narshapur_forest,_AP_W2_IMG_0867.jpg"
+    },
+    "teamKnowledge": "Very bitter. Boiled and drunk by people with diabetes (kencing manis, darah manis).",
+    "teamKnowledgeMr": "Sangat pahit. Direbus dan diminum oleh orang yang menghidap kencing manis atau darah manis.",
+    "sharedBy": null
   },
   {
-    "id": 22,
+    "id": 8,
     "name": "Serai Wangi",
     "latin": "Cymbopogon spp.",
-    "category": "Aromatic grasses",
-    "image": "serai-wangi",
+    "image": null,
     "description": "Citronella grass has a stronger scent than lemongrass and is used mainly on the outside of the body: its oil goes into lotions, soap and mosquito repellents (FRIM). In Malay traditional medicine it has been used for fever and muscle pain, and the roots are described as diuretic. One practitioner in FRIM’s bertungku survey lined the heated stones with serai wangi leaves.",
     "englishName": "Citronella grass",
     "descriptionMr": "Serai wangi baunya lebih kuat daripada serai dapur dan terutama sekali dipakai di luar badan: minyaknya dibuat jadi losyen, sabun, dan penghalau nyamuk (FRIM). Dalam perubatan tradisional Melayu, serai wangi dipakai untuk demam dan lenguh otot, dan akarnya disebut bersifat diuretik. Seorang pengamal dalam tinjauan bertungku FRIM memakai daun serai wangi sebagai alas batu panas.",
-    "plantingDate": null,
+    "plantingDate": "2026-12-20",
     "actualPhoto": null,
-    "verified": false,
+    "verified": true,
     "notes": null,
     "reference": null,
     "traits": null,
@@ -923,20 +321,22 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "cropped": false,
       "source": "https://commons.wikimedia.org/wiki/File:Cymbopogon_nardus_(DITSL).JPG"
-    }
+    },
+    "teamKnowledge": "Used as a mosquito repellent, cooked with oil.",
+    "teamKnowledgeMr": "Digunakan sebagai penghalau nyamuk, dimasak bersama minyak.",
+    "sharedBy": null
   },
   {
-    "id": 23,
-    "name": "Sirih Cina",
-    "latin": "Peperomia pellucida",
-    "category": "Leafy herbs",
-    "image": "sirih-cina",
-    "description": "A small, fleshy herb with shiny heart-shaped leaves, called ketumpangan air in Malay and suruhan in Java. According to PROSEA, in Peninsular Malaysia the whole plant is boiled and the water drunk for rheumatism and tiredness; in Java the leaf juice is used for colic and bruised leaves are put on the temples for headache. Malaysian herbal data advise avoiding it in pregnancy and breastfeeding because too little is known.",
-    "englishName": "Shiny bush",
-    "descriptionMr": "Herba kecil berdaging dengan daun berkilat berbentuk hati, dipanggil ketumpangan air dalam bahasa Melayu dan suruhan di Jawa. Menurut PROSEA, di Semenanjung Malaysia seluruh tanaman direbus dan airnya diminum untuk reumatik dan keletihan; di Jawa sari daunnya dipakai untuk kolik dan daun yang dilenyek dilekatkan di pelipis untuk sakit kepala. Data herba Malaysia menasihatkan mengelakkannya ketika mengandung dan menyusukan anak kerana maklumatnya masih sedikit.",
-    "plantingDate": null,
+    "id": 9,
+    "name": "Temu Kunci",
+    "latin": "Boesenbergia rotunda",
+    "image": null,
+    "description": "Fingerroot is a ginger-family herb with a cluster of finger-shaped rhizomes. In Malay and Indonesian practice the fresh rhizome goes into tonics for women after childbirth and is taken for the stomach, and it also flavours curries and soups. Reviews list further folk uses for stomach ache, indigestion, wind and muscle pain.",
+    "englishName": "Fingerroot",
+    "descriptionMr": "Temu kunci ialah herba keluarga halia dengan rimpang memanjang seperti jari yang tumbuh berumpun. Dalam amalan Melayu dan Indonesia, rimpang segarnya dipakai dalam ramuan penguat bagi perempuan lepas bersalin dan sebagai ubat perut, serta sebagai perencah kari dan sup. Tinjauan pustaka mencatat kegunaan tradisional lain untuk sakit perut, gangguan penghadaman, kembung, dan lenguh otot.",
+    "plantingDate": "2026-12-20",
     "actualPhoto": null,
-    "verified": false,
+    "verified": true,
     "notes": null,
     "reference": null,
     "traits": null,
@@ -945,73 +345,93 @@
     "growingMr": null,
     "illustration": null,
     "hotspots": [],
-    "traditionalUses": "The whole plant is used fresh. In Java it is also eaten as a salad.",
-    "traditionalUsesMr": "Seluruh tanaman dipakai segar. Di Jawa tanaman ini juga dimakan sebagai ulam.",
+    "traditionalUses": "The fresh rhizome is the part used. In Indonesia it is an ingredient of jamu tonics for women after childbirth.",
+    "traditionalUsesMr": "Bahagian yang dipakai ialah rimpang segar. Di Indonesia rimpang ini jadi bahan jamu penguat untuk perempuan lepas bersalin.",
     "references": [
       {
-        "name": "PROSEA: Peperomia pellucida",
-        "url": "https://prosea.prota4u.org/view.aspx?id=359"
+        "name": "Malaysian Journal of Science (2020)",
+        "url": "https://jupidi.um.edu.my/index.php/MJS/article/download/17799/11776/54395"
       },
       {
-        "name": "GlobinMed: Peperomia pellucida",
-        "url": "https://globinmed.com/?p=30835"
-      }
-    ]
-  },
-  {
-    "id": 24,
-    "name": "Daun Urang-Aring",
-    "latin": "Eclipta prostrata",
-    "category": "Flowering plants",
-    "image": "urang-aring",
-    "description": "A low herb with small white flower heads. PROSEA records the juice used to dye hair black and encourage its growth, and the Malaysian Herbal Monograph notes a leaf decoction drunk and leaves used in hair treatment. In Malaysia a root decoction with cumin has been given to women after childbirth, and in Java the leaves are eaten raw as lalap.",
-    "englishName": "False daisy",
-    "descriptionMr": "Herba rendah dengan kepala bunga kecil berwarna putih. PROSEA mencatat sarinya dipakai untuk menghitamkan rambut dan merangsang pertumbuhannya, dan Monograf Herba Malaysia mencatat air rebusan daun yang diminum serta daun untuk penjagaan rambut. Di Malaysia air rebusan akar dengan jintan pernah diberikan kepada perempuan lepas bersalin, dan di Jawa daunnya dimakan mentah sebagai ulam.",
-    "plantingDate": null,
-    "actualPhoto": null,
-    "verified": false,
-    "notes": null,
-    "reference": null,
-    "traits": null,
-    "traitsMr": null,
-    "growing": null,
-    "growingMr": null,
-    "illustration": null,
-    "hotspots": [],
-    "traditionalUses": "Leaves are the part most used. The monograph classes the uses as folk uses.",
-    "traditionalUsesMr": "Bahagian yang paling kerap dipakai ialah daun. Monograf menggolongkan kegunaan ini sebagai kegunaan tradisional.",
-    "references": [
-      {
-        "name": "Malaysian Herbal Monograph: Urang-aring leaves",
-        "url": "https://globinmed.com/?p=31588"
-      },
-      {
-        "name": "PROSEA: Eclipta prostrata",
-        "url": "https://uses.plantnet-project.org/en/Eclipta_alba_(PROSEA)"
+        "name": "Review of Boesenbergia rotunda, PubMed Central",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3519102"
       }
     ],
-    "photo": "photos/urang-aring.webp",
+    "photo": "photos/temu-kunci.webp",
     "photoType": "photo",
     "photoCredit": {
-      "author": "Billjones94",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "author": "Kembangraps",
+      "license": "public domain",
+      "licenseUrl": null,
       "cropped": false,
-      "source": "https://commons.wikimedia.org/wiki/File:False_daisy_or_bhringraj_(Eclipta_prostrata)_flower.jpg"
-    }
+      "source": "https://commons.wikimedia.org/wiki/File:Temu_kunci.png"
+    },
+    "teamKnowledge": "Used for body aches, to improve blood circulation and to break down fats; also mentioned for cancer. It is fragrant.",
+    "teamKnowledgeMr": "Digunakan untuk sengal badan, melancarkan peredaran darah dan memecahkan lemak; turut disebut untuk kanser. Baunya wangi.",
+    "sharedBy": "Insyi"
   },
   {
-    "id": 25,
+    "id": 10,
+    "name": "Kumis Kucing",
+    "latin": "Orthosiphon aristatus",
+    "image": null,
+    "description": "The long stamens of its flowers look like a cat’s whiskers, hence kumis kucing in Indonesia and misai kucing in Malaysia. Dried leaves are brewed as “Java tea”, and in Malaysia the tea is traditionally drunk for kidney stones, urinary complaints and diabetes (Ashraf et al., 2018). A rat study found a diuretic effect weaker than standard drugs and advised care because kidney enzymes rose slightly.",
+    "englishName": "Cat’s whiskers",
+    "descriptionMr": "Benang sari bunganya yang panjang menyerupai misai kucing; di Malaysia tanaman ini dipanggil misai kucing. Daun keringnya direbus sebagai “teh Jawa”, dan di Malaysia teh ini secara tradisional diminum untuk batu karang, penyakit saluran kencing, dan kencing manis (Ashraf et al., 2018). Kajian pada tikus mendapati kesan diuretiknya lebih lemah daripada ubat piawai dan menasihatkan berhati-hati kerana enzim buah pinggang naik sedikit.",
+    "plantingDate": "2026-12-20",
+    "actualPhoto": null,
+    "verified": true,
+    "notes": null,
+    "reference": {
+      "name": "NParks Flora & Fauna Web",
+      "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2285"
+    },
+    "traits": "Opposite toothed leaves; flowers with prominent long stamens.",
+    "traitsMr": "Daun berhadapan bertepi bergerigi; bunga berbenang sari panjang.",
+    "growing": "Full sun to partial shade; moist, well-drained soil.",
+    "growingMr": "Matahari penuh hingga teduh separuh; tanah lembap dengan saliran baik.",
+    "illustration": null,
+    "hotspots": [],
+    "traditionalUses": "Both the white-flowered and purple-flowered forms are used. Anyone with kidney disease should ask a doctor first.",
+    "traditionalUsesMr": "Bunga putih mahupun ungu sama-sama dipakai. Orang yang ada penyakit buah pinggang eloklah bertanya doktor dulu.",
+    "references": [
+      {
+        "name": "Ashraf et al. (2018), review of Orthosiphon stamineus",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6142889"
+      },
+      {
+        "name": "Review of misai kucing, Malaysian Applied Biology (2024)",
+        "url": "https://jms.mabjournal.com/index.php/mab/article/download/2774/891/6700"
+      },
+      {
+        "name": "Diuretic study, Journal of Ethnopharmacology (2009)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19375494/"
+      }
+    ],
+    "photo": "photos/kumis-kucing.webp",
+    "photoType": "photo",
+    "photoCredit": {
+      "author": "Jeevan Jose, Kerala, India",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "cropped": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Orthosiphon_aristatus_in_Kadavoor.jpg"
+    },
+    "teamKnowledge": "Used by people who cannot hold their urine, for the kidneys and for smoother urination. Boiled with gula banting.",
+    "teamKnowledgeMr": "Digunakan oleh orang yang tidak tahan kencing, untuk buah pinggang dan untuk melancarkan kencing. Direbus bersama gula banting.",
+    "sharedBy": "Jannah"
+  },
+  {
+    "id": 11,
     "name": "Daun Bangun-Bangun",
     "latin": "Coleus amboinicus",
-    "category": "Leafy herbs",
-    "image": "bangun",
+    "image": null,
     "description": "A herb with thick, soft leaves that smell of oregano, known in Malaysia as bangun-bangun. Malay accounts pound the leaves with lime paste and apply them over the throat for cough. The Batak of North Sumatra eat the leaves as a soup after childbirth to encourage breast milk, and a small trial in Indonesia found higher milk volume, though evidence is limited (Damanik et al., 2006). Hati-hati and daun jinten are other names for it in Malaysia and Sumatra.",
     "englishName": "Indian borage",
     "descriptionMr": "Herba berdaun tebal dan lembut dengan bau mirip oregano, dikenali di Malaysia sebagai bangun-bangun. Catatan Melayu menyebut daun yang ditumbuk dengan kapur sirih dibalurkan di leher untuk batuk. Orang Batak di Sumatera Utara memakan daunnya sebagai sup lepas bersalin untuk menambah susu ibu, dan satu ujian kecil di Indonesia mendapati isi padu susu ibu lebih tinggi, walaupun buktinya terhad (Damanik et al., 2006). Hati-hati dan daun jintan ialah nama lain tanaman ini di Malaysia dan Sumatera.",
-    "plantingDate": null,
+    "plantingDate": "2026-12-20",
     "actualPhoto": null,
-    "verified": false,
+    "verified": true,
     "notes": null,
     "reference": null,
     "traits": null,
@@ -1044,6 +464,543 @@
       "licenseUrl": null,
       "cropped": false,
       "source": "https://commons.wikimedia.org/wiki/File:Leaf_-pani_koorkka.JPG"
-    }
+    },
+    "teamKnowledge": "Used for headache: mixed with water and oil and placed on the head.",
+    "teamKnowledgeMr": "Digunakan untuk sakit kepala: dicampur dengan air dan minyak, kemudian diletakkan di atas kepala.",
+    "sharedBy": "Baqir"
+  },
+  {
+    "id": 12,
+    "name": "Kunyit Putih",
+    "latin": "Curcuma zedoaria",
+    "image": null,
+    "description": "Several related rhizome plants can be called white turmeric. The one shown here is Curcuma zedoaria (temu putih). PROSEA records its rhizome chewed against bad breath and a decoction drunk for stomach-ache, indigestion and colds, and Malay traditional claims list the rhizome decoction as a tonic and for indigestion.",
+    "englishName": "White turmeric",
+    "descriptionMr": "Beberapa tanaman rimpang yang berkerabat boleh disebut kunyit putih. Yang ditunjukkan di sini ialah Curcuma zedoaria (temu putih). PROSEA mencatat rimpangnya dikunyah untuk bau mulut dan air rebusannya diminum untuk sakit perut, gangguan penghadaman dan selesema, manakala tuntutan tradisional Melayu menyenaraikan air rebusan rimpang sebagai penguat dan untuk gangguan penghadaman.",
+    "plantingDate": "2026-12-20",
+    "actualPhoto": null,
+    "verified": true,
+    "notes": null,
+    "reference": null,
+    "traits": null,
+    "traitsMr": null,
+    "growing": null,
+    "growingMr": null,
+    "illustration": null,
+    "hotspots": [],
+    "traditionalUses": "The rhizome is boiled as a decoction.",
+    "traditionalUsesMr": "Rimpangnya direbus jadi air rebusan.",
+    "references": [
+      {
+        "name": "PROSEA: Curcuma zedoaria",
+        "url": "https://prosea.prota4u.org/view.aspx?id=205"
+      },
+      {
+        "name": "Malaysian traditional claims, BMC Complementary Medicine (2014)",
+        "url": "https://bmccomplementmedtherapies.biomedcentral.com/articles/10.1186/1472-6882-14-492/tables/2"
+      }
+    ],
+    "photo": "photos/kunyit-putih.webp",
+    "photoType": "illustration",
+    "photoCredit": {
+      "author": "Franz Eugen Köhler, Köhler’s Medizinal-Pflanzen",
+      "license": "public domain",
+      "licenseUrl": null,
+      "cropped": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Curcuma_zedoaria_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-048.jpg"
+    },
+    "teamKnowledge": "Its roots are said to help prevent cancer.",
+    "teamKnowledgeMr": "Akarnya dikatakan baik untuk mencegah kanser.",
+    "sharedBy": "Rau"
+  },
+  {
+    "id": 13,
+    "name": "Tampal Besi",
+    "latin": "Phyllanthus reticulatus",
+    "image": null,
+    "description": "A sprawling shrub with thin, oval leaves arranged in two rows along slender branches, and small round berries that ripen from red to black. It grows in hedges and scrub across tropical Asia.",
+    "englishName": "Black honey shrub",
+    "descriptionMr": "Semak menjalar dengan daun nipis berbentuk bujur yang tersusun dua baris di sepanjang dahan yang ramping, serta buah beri kecil dan bulat yang masak daripada merah menjadi hitam. Ia tumbuh di pagar dan belukar di seluruh Asia tropika.",
+    "plantingDate": "2026-12-20",
+    "actualPhoto": null,
+    "verified": true,
+    "notes": null,
+    "reference": null,
+    "traits": null,
+    "traitsMr": null,
+    "growing": null,
+    "growingMr": null,
+    "illustration": null,
+    "hotspots": [],
+    "traditionalUses": null,
+    "traditionalUsesMr": null,
+    "references": [],
+    "photo": "photos/tampal-besi.webp",
+    "photoType": "photo",
+    "photoCredit": {
+      "author": "Aris riyanto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "cropped": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Arya-Phyllanthus_reticulatus_-_ileng-ileng_dawat_-_Pilangsari_2019_5.jpg"
+    },
+    "teamKnowledge": "Used for long-lasting fever (demam menahun) and jaundice. Boiled.",
+    "teamKnowledgeMr": "Digunakan untuk demam menahun dan sakit kuning. Direbus.",
+    "sharedBy": "Almas"
+  },
+  {
+    "id": 14,
+    "name": "Bonglai",
+    "latin": "Zingiber montanum",
+    "image": null,
+    "description": "A ginger-family plant with strongly scented, sharp-tasting yellow rhizomes. The Malaysian Herbal Monograph, citing Burkill and Perry, records the rhizome for fever and intestinal complaints, its juice for boils, the crushed rhizome on the head for headache, and a spirit-based lotion for joint pain and bruises. The plant is also applied to the whole body after childbirth, and the boiled leaves are drunk for stomach pain.",
+    "englishName": "Bangle",
+    "descriptionMr": "Tanaman keluarga halia dengan rimpang kuning yang sangat berbau dan rasanya pedas. Monograf Herba Malaysia, merujuk Burkill dan Perry, mencatat rimpangnya untuk demam dan gangguan usus, sarinya untuk bisul, rimpang yang dilumatkan di kepala untuk sakit kepala, serta losyen berasas arak untuk sakit sendi dan lebam. Tanaman ini juga dibalurkan ke seluruh badan lepas bersalin, dan air rebusan daunnya diminum untuk sakit perut.",
+    "plantingDate": "2026-12-20",
+    "actualPhoto": null,
+    "verified": true,
+    "notes": null,
+    "reference": null,
+    "traits": null,
+    "traitsMr": null,
+    "growing": null,
+    "growingMr": null,
+    "illustration": null,
+    "hotspots": [],
+    "traditionalUses": "The monograph describes these as folk uses that are not supported by experimental or clinical data.",
+    "traditionalUsesMr": "Monograf menerangkan semua ini sebagai kegunaan tradisional yang tak disokong data uji kaji atau klinikal.",
+    "references": [
+      {
+        "name": "Malaysian Herbal Monograph: Bongelai rhizome",
+        "url": "https://globinmed.com/medicinal_herbs/zingiber-montanum-j-koenig-link-ex-a-dietr"
+      }
+    ],
+    "photo": "photos/bonglai.webp",
+    "photoType": "photo",
+    "photoCredit": {
+      "author": "Benoit Blanchard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "cropped": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Banglai_Feuilles_et_Fleurs_3890.jpg"
+    },
+    "teamKnowledge": "The roots are used for insect bites (serangga minggap) and to reduce the swelling of bruises (lebam): blended with manjakani, turmeric and ground rice.",
+    "teamKnowledgeMr": "Akarnya digunakan untuk serangga minggap dan untuk mengempiskan lebam: dikisar bersama manjakani, kunyit dan beras yang sudah dikisar.",
+    "sharedBy": "Syahirah"
+  },
+  {
+    "id": 15,
+    "name": "Kaca Beling",
+    "latin": "Strobilanthes crispa",
+    "image": null,
+    "description": "A shrub whose long leaves can feel rough, called pecah beling or pecah kaca in Malaysia and keji beling in Indonesia. In Malaysia the leaves are brewed as a tea that local people believe helps with kidney stones, often together with misai kucing (Zakaria et al., 2023). Research so far is mostly laboratory and animal work, and clinical evidence is limited.",
+    "englishName": "Keji beling",
+    "descriptionMr": "Semak berdaun panjang yang kadang terasa kasar, dipanggil pecah beling atau pecah kaca di Malaysia dan keji beling di Indonesia. Di Malaysia daunnya direbus jadi teh yang dipercayai orang boleh membantu batu karang (batu buah pinggang), selalunya bersama misai kucing (Zakaria et al., 2023). Kajian setakat ini kebanyakannya dibuat di makmal dan pada haiwan; bukti klinikalnya masih terhad.",
+    "plantingDate": "2026-12-20",
+    "actualPhoto": null,
+    "verified": true,
+    "notes": null,
+    "reference": null,
+    "traits": null,
+    "traitsMr": null,
+    "growing": null,
+    "growingMr": null,
+    "illustration": null,
+    "hotspots": [],
+    "traditionalUses": "The leaves are used, as a tea or infusion. Anyone with kidney disease, or taking medicine that affects fluid balance, should ask a doctor first.",
+    "traditionalUsesMr": "Bahagian yang dipakai ialah daun, dibuat teh atau air rebusan. Orang yang ada penyakit buah pinggang, atau yang makan ubat yang menjejaskan keseimbangan cecair badan, eloklah bertanya doktor dulu.",
+    "references": [
+      {
+        "name": "Zakaria et al. (2023), Journal of Herbal Medicine",
+        "url": "https://irep.iium.edu.my/107129/"
+      },
+      {
+        "name": "Review of keji beling, Jurnal Jamu Indonesia (2025)",
+        "url": "https://jamu-journal.ipb.ac.id/index.php/JJI/article/download/305/188"
+      }
+    ],
+    "photo": "photos/kaca-beling.webp",
+    "photoType": "photo",
+    "photoCredit": {
+      "author": "阿橋 HQ",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "cropped": false,
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%BB%91%E9%9D%A2%E5%B0%87%E8%BB%8D_Strobilanthes_crispus_-%E6%AA%B3%E5%9F%8E%E6%A4%8D%E7%89%A9%E5%9C%92_Penang_Botanic_Garden-_(9216126012).jpg"
+    },
+    "teamKnowledge": "Used for kidney stones. Boiled with turmeric.",
+    "teamKnowledgeMr": "Digunakan untuk batu ginjal. Direbus bersama kunyit.",
+    "sharedBy": "Sabby"
+  },
+  {
+    "id": 16,
+    "name": "Gingseng",
+    "latin": "Talinum paniculatum",
+    "image": null,
+    "description": "Known in Indonesia as ginseng Jawa, Talinum paniculatum is a leafy plant with a swollen root, sold in markets as a vegetable and taken as a general tonic and to support milk flow in nursing mothers. It is not related to true ginseng (Panax), which belongs to a different family.",
+    "englishName": "Javanese ginseng",
+    "descriptionMr": "Dikenali di Indonesia sebagai ginseng Jawa, Talinum paniculatum ialah tanaman berdaun dengan akar membengkak yang dijual di pasar sebagai sayur dan diminum sebagai penyegar badan serta untuk melancarkan susu ibu. Tanaman ini tidak berkerabat dengan ginseng sebenar (Panax) yang datang daripada famili berbeza.",
+    "plantingDate": "2026-12-20",
+    "actualPhoto": null,
+    "verified": true,
+    "notes": null,
+    "reference": null,
+    "traits": null,
+    "traitsMr": null,
+    "growing": null,
+    "growingMr": null,
+    "illustration": null,
+    "hotspots": [],
+    "traditionalUses": "Leaves are eaten as a vegetable or lalap. Scientific evidence for specific effects is still limited.",
+    "traditionalUsesMr": "Daunnya dimakan sebagai sayur atau ulam. Bukti saintifik untuk khasiat tertentu masih terhad.",
+    "references": [
+      {
+        "name": "Silalahi (2022), Talinum paniculatum, Pro-Life",
+        "url": "https://core.ac.uk/download/524961953.pdf"
+      },
+      {
+        "name": "Linardi et al., Javanese ginseng study",
+        "url": "https://ejournal.uki.ac.id/index.php/edumatsains/article/download/3331/2150/13236"
+      }
+    ],
+    "photo": "photos/gingseng.webp",
+    "photoType": "photo",
+    "photoCredit": {
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "cropped": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Talinum_paniculatum_5Dsr_7057.jpg"
+    },
+    "teamKnowledge": "Used for male fertility.",
+    "teamKnowledgeMr": "Digunakan untuk kesuburan lelaki.",
+    "sharedBy": null
+  },
+  {
+    "id": 17,
+    "name": "Daun Kekbong",
+    "latin": null,
+    "image": null,
+    "description": "A local name from the Gedung Tabib planting list, confirmed by our team. No published botanical record of this name has been found, so its scientific name has not yet been matched.",
+    "englishName": null,
+    "descriptionMr": "Nama tempatan daripada senarai penanaman Gedung Tabib, yang telah disahkan oleh pasukan kami. Tiada rekod botani yang diterbitkan untuk nama ini ditemui, jadi nama saintifiknya belum dipadankan.",
+    "plantingDate": "2026-12-20",
+    "actualPhoto": null,
+    "verified": true,
+    "notes": null,
+    "reference": null,
+    "traits": null,
+    "traitsMr": null,
+    "growing": null,
+    "growingMr": null,
+    "illustration": null,
+    "hotspots": [],
+    "traditionalUses": null,
+    "traditionalUsesMr": null,
+    "references": [],
+    "photo": null,
+    "photoType": null,
+    "photoCredit": null,
+    "teamKnowledge": "Used for ingrown nails and for anything that has turned to pus (bernanah).",
+    "teamKnowledgeMr": "Digunakan untuk kuku tumbuh ke dalam dan apa-apa yang bernanah.",
+    "sharedBy": null
+  },
+  {
+    "id": 18,
+    "name": "Bunge Melati",
+    "latin": "Jasminum spp.",
+    "image": null,
+    "description": "Jasmine (melati) is grown for its white, strongly scented flowers, which in Malaysia are sold as garlands and worn in the hair. Across the Malay Archipelago, PROSEA records bruised flowers or leaf poultices applied to the breast to dry up milk, flower infusions for chest complaints, and leaf poultices for ulcers and skin problems. Jasminum sambac is also listed for headache and joint pain.",
+    "englishName": "Jasmine",
+    "descriptionMr": "Melati ditanam kerana bunganya yang putih dan sangat wangi; di Malaysia bunganya dirangkai jadi untaian dan dipakai di rambut. PROSEA mencatat bahawa di Nusantara bunga yang dilumatkan atau tapal daun dilekatkan pada payudara untuk menghentikan susu ibu, air seduhan bunga dipakai untuk sakit dada, dan tapal daun untuk bisul serta masalah kulit. Jasminum sambac juga dicatat untuk sakit kepala dan sakit sendi.",
+    "plantingDate": "2026-12-20",
+    "actualPhoto": null,
+    "verified": true,
+    "notes": null,
+    "reference": null,
+    "traits": null,
+    "traitsMr": null,
+    "growing": null,
+    "growingMr": null,
+    "illustration": null,
+    "hotspots": [],
+    "traditionalUses": "Malay confinement care values jasmine leaves for warming the body after childbirth, as summarised in FRIM’s 2025 study of bertungku.",
+    "traditionalUsesMr": "Penjagaan pantang Melayu menghargai daun melati untuk menghangatkan badan lepas bersalin, sebagaimana yang diringkaskan dalam kajian FRIM 2025 tentang bertungku.",
+    "references": [
+      {
+        "name": "PROSEA: Jasminum",
+        "url": "https://uses.plantnet-project.org/en/Jasminum_(PROSEA)"
+      },
+      {
+        "name": "FRIM, bertungku and Malay practitioners (2025)",
+        "url": "https://jtfs.frim.gov.my/jtfs/article/download/3280/2002/5000"
+      }
+    ],
+    "photo": "photos/melati.webp",
+    "photoType": "photo",
+    "photoCredit": {
+      "author": "Habib M’henni",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "cropped": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Arabian_jasmin,_Tunisia_2010.jpg"
+    },
+    "teamKnowledge": "Used for eczema: blended with glutinous rice flour (tepung pulut) and turmeric.",
+    "teamKnowledgeMr": "Digunakan untuk ekzema: dikisar bersama tepung pulut dan kunyit.",
+    "sharedBy": null
+  },
+  {
+    "id": 19,
+    "name": "Jarak",
+    "latin": "Ricinus communis",
+    "image": null,
+    "description": "Castor (Ricinus communis) is a fast-growing shrub with large, star-shaped leaves and spiky seed capsules. Castor oil is pressed from its seeds. The raw seeds contain ricin and are highly poisonous, so no part of the plant should be eaten. “Jarak” is also used for jarak pagar (Jatropha curcas), a different plant.",
+    "englishName": "Castor oil plant",
+    "descriptionMr": "Jarak kepyar (Ricinus communis) ialah semak yang cepat membesar dengan daun besar berbentuk bintang dan kapsul biji yang berduri. Minyak jarak (castor oil) diperah daripada bijinya. Biji mentahnya mengandungi risin dan sangat beracun, jadi tiada bahagian tanaman ini yang boleh dimakan. “Jarak” juga dipakai untuk jarak pagar (Jatropha curcas), tanaman yang berbeza.",
+    "plantingDate": "2026-12-20",
+    "actualPhoto": null,
+    "verified": true,
+    "notes": null,
+    "reference": null,
+    "traits": null,
+    "traitsMr": null,
+    "growing": null,
+    "growingMr": null,
+    "illustration": null,
+    "hotspots": [],
+    "traditionalUses": null,
+    "traditionalUsesMr": null,
+    "references": [],
+    "photo": "photos/jarak.webp",
+    "photoType": "photo",
+    "photoCredit": {
+      "author": "Alvesgaspar",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "cropped": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Ricinus_March_2010-1.jpg"
+    },
+    "teamKnowledge": "Used for children with bloated stomachs or fever: the leaves are crushed and placed on the head. Castor oil, pressed from the seeds, can be used on the face and hair.",
+    "teamKnowledgeMr": "Digunakan untuk kanak-kanak yang kembung perut atau demam: daunnya dilumatkan dan diletakkan di atas kepala. Minyak jarak (castor oil), yang diperah daripada bijinya, boleh dipakai pada muka dan rambut.",
+    "sharedBy": null
+  },
+  {
+    "id": 20,
+    "name": "Daun Sedingin",
+    "latin": "Kalanchoe pinnata",
+    "image": null,
+    "description": "A fleshy succulent herb with thick leaves and scalloped edges. Tiny plantlets sprout along the leaf margins and drop to root where they fall, so it is sometimes called the “life plant”. It bears drooping, bell-shaped flowers in pinkish green.",
+    "englishName": "Cathedral bells",
+    "descriptionMr": "Herba sukulen berdaging dengan daun tebal bertepi beralun. Anak pokok kecil tumbuh di sepanjang tepi daun lalu jatuh dan berakar di tempat ia mendarat, sebab itu kadang-kadang digelar “pokok hayat”. Bunganya berbentuk loceng, terkulai dan berwarna hijau kemerah-jambuan.",
+    "plantingDate": "2026-12-20",
+    "actualPhoto": null,
+    "verified": true,
+    "notes": null,
+    "reference": null,
+    "traits": null,
+    "traitsMr": null,
+    "growing": null,
+    "growingMr": null,
+    "illustration": null,
+    "hotspots": [],
+    "traditionalUses": null,
+    "traditionalUsesMr": null,
+    "references": [],
+    "photo": "photos/sedingin.webp",
+    "photoType": "photo",
+    "photoCredit": {
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "cropped": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Kalanchoe_pinnata_kz1.JPG"
+    },
+    "teamKnowledge": "Used for fever: the leaves are pounded and applied as a compress on the forehead.",
+    "teamKnowledgeMr": "Digunakan untuk demam: daunnya ditumbuk dan dilekatkan sebagai tuam pada dahi.",
+    "sharedBy": null
+  },
+  {
+    "id": 21,
+    "name": "Bunga Raya",
+    "latin": "Hibiscus rosa-sinensis",
+    "image": null,
+    "description": "A shrub with glossy leaves and large, showy red flowers with a long central column of stamens. Bunga raya is the national flower of Malaysia.",
+    "englishName": "Hibiscus",
+    "descriptionMr": "Pokok renek berdaun berkilat dengan bunga merah yang besar dan menarik, serta tiang benang sari yang panjang di tengah. Bunga raya ialah bunga kebangsaan Malaysia.",
+    "plantingDate": "2026-12-20",
+    "actualPhoto": null,
+    "verified": true,
+    "notes": null,
+    "reference": null,
+    "traits": null,
+    "traitsMr": null,
+    "growing": null,
+    "growingMr": null,
+    "illustration": null,
+    "hotspots": [],
+    "traditionalUses": null,
+    "traditionalUsesMr": null,
+    "references": [],
+    "photo": "photos/bunga-raya.webp",
+    "photoType": "photo",
+    "photoCredit": {
+      "author": "Andy / Andrew Fogg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "cropped": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Hibiscus_Brilliant.jpg"
+    },
+    "teamKnowledge": "Used for children with fever: the flowers are kneaded until they release their slime, then placed on the forehead to bring the temperature down.",
+    "teamKnowledgeMr": "Digunakan untuk kanak-kanak yang demam: bunganya diramas sehingga mengeluarkan lendir, kemudian diletakkan di atas dahi untuk menurunkan suhu badan.",
+    "sharedBy": null
+  },
+  {
+    "id": 22,
+    "name": "Daun Dukung Anak",
+    "latin": "Phyllanthus niruri",
+    "image": null,
+    "description": "A small, upright herb whose tiny leaflets sit in two neat rows along slender branches, with minute flowers and fruits hanging beneath. It often grows as a weed in gardens and open ground, and is known as meniran in Indonesia. It is also called aming buah.",
+    "englishName": "Stonebreaker",
+    "descriptionMr": "Herba kecil yang tegak; anak daunnya yang halus tersusun dalam dua barisan kemas di sepanjang dahan ramping, dengan bunga dan buah kecil bergantung di bawahnya. Ia sering tumbuh sebagai rumpai di kebun dan tanah lapang, dan dikenali sebagai meniran di Indonesia. Ia juga disebut aming buah.",
+    "plantingDate": "2026-12-20",
+    "actualPhoto": null,
+    "verified": true,
+    "notes": null,
+    "reference": null,
+    "traits": null,
+    "traitsMr": null,
+    "growing": null,
+    "growingMr": null,
+    "illustration": null,
+    "hotspots": [],
+    "traditionalUses": null,
+    "traditionalUsesMr": null,
+    "references": [],
+    "photo": "photos/dukung-anak.webp",
+    "photoType": "photo",
+    "photoCredit": {
+      "author": "archivo fotográfico “CIENCIA20”",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "cropped": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Phyllanthus_niruri.jpg"
+    },
+    "teamKnowledge": "Used for people with shortness of breath: the roots are washed and prepared with rock sugar (gula batu), then drunk.",
+    "teamKnowledgeMr": "Digunakan untuk orang yang sesak nafas: akarnya dicuci dan disediakan bersama gula batu, kemudian diminum.",
+    "sharedBy": null
+  },
+  {
+    "id": 23,
+    "name": "Daun Ruku-Ruku",
+    "latin": "Ocimum tenuiflorum",
+    "image": null,
+    "description": "A fragrant, bushy herb in the basil family, with softly hairy stems, toothed leaves and spikes of small purplish flowers. Ruku-ruku leaves are added to Malay dishes for their strong aroma.",
+    "englishName": "Holy basil",
+    "descriptionMr": "Herba wangi berbentuk semak dalam keluarga selasih, dengan batang berbulu lembut, daun bergerigi dan tangkai bunga kecil keunguan. Daun ruku-ruku ditambah ke dalam masakan Melayu kerana baunya yang kuat.",
+    "plantingDate": "2026-12-20",
+    "actualPhoto": null,
+    "verified": true,
+    "notes": null,
+    "reference": null,
+    "traits": null,
+    "traitsMr": null,
+    "growing": null,
+    "growingMr": null,
+    "illustration": null,
+    "hotspots": [],
+    "traditionalUses": null,
+    "traditionalUsesMr": null,
+    "references": [],
+    "photo": "photos/ruku-ruku.webp",
+    "photoType": "photo",
+    "photoCredit": {
+      "author": "Shashidhara halady",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "cropped": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Tulsi_or_Tulasi_Holy_basil.jpg"
+    },
+    "teamKnowledge": "Cooked in coconut-milk dishes (lauk lemak) to relieve wind and for its fragrance.",
+    "teamKnowledgeMr": "Dimasak dalam lauk lemak untuk membuang angin dan untuk baunya yang harum.",
+    "sharedBy": null
+  },
+  {
+    "id": 24,
+    "name": "Daun Kari",
+    "latin": "Murraya koenigii",
+    "image": null,
+    "description": "Curry leaf is a small tree with aromatic compound leaves used in Malay, South Asian and Southeast Asian cooking. Malaysian traditional practitioners use the leaves for people with diabetes who also have kidney trouble (Journal of Ethnopharmacology, 2011), and Department of Agriculture notes list indigestion, constipation, insect bites and swellings.",
+    "englishName": "Curry leaf",
+    "descriptionMr": "Daun kari datang daripada pokok kecil dengan daun majmuk yang wangi dan dipakai dalam masakan Melayu, Asia Selatan, dan Asia Tenggara. Pengamal tradisional di Malaysia memakai daunnya bagi penghidap kencing manis yang juga ada masalah buah pinggang (Journal of Ethnopharmacology, 2011), dan catatan Jabatan Pertanian menyebut kegunaan untuk gangguan penghadaman, sembelit, gigitan serangga, dan bengkak.",
+    "plantingDate": "2026-12-20",
+    "actualPhoto": null,
+    "verified": true,
+    "notes": null,
+    "reference": null,
+    "traits": null,
+    "traitsMr": null,
+    "growing": null,
+    "growingMr": null,
+    "illustration": null,
+    "hotspots": [],
+    "traditionalUses": "Fresh leaves are used, in cooking and in home remedies. Malaysia has a published herbal monograph for the leaves.",
+    "traditionalUsesMr": "Daun segar dipakai, untuk masakan mahupun ramuan rumah. Malaysia ada monograf herba yang diterbitkan untuk daun ini.",
+    "references": [
+      {
+        "name": "Journal of Ethnopharmacology (2011)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21354289/"
+      },
+      {
+        "name": "Malaysian Department of Agriculture notes, via GlobinMed",
+        "url": "https://globinmed.com/?p=24831"
+      }
+    ],
+    "photo": "photos/daun-kari.webp",
+    "photoType": "photo",
+    "photoCredit": {
+      "author": "Rantingsteve",
+      "license": "public domain",
+      "licenseUrl": null,
+      "cropped": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Curry_Trees.jpg"
+    },
+    "teamKnowledge": "Used to help prevent cancer, in cooking and as medicine.",
+    "teamKnowledgeMr": "Digunakan untuk mencegah kanser, untuk memasak dan sebagai ubat.",
+    "sharedBy": null
+  },
+  {
+    "id": 25,
+    "name": "Lidah Buaya",
+    "latin": "Aloe vera",
+    "image": null,
+    "description": "A succulent with a rosette of thick, fleshy, toothed leaves that store a clear gel. It is grown widely in gardens and pots, and the gel is common in skin-care products.",
+    "englishName": "Aloe vera",
+    "descriptionMr": "Tanaman sukulen dengan roset daun tebal, berdaging dan bergerigi yang menyimpan gel jernih. Ia ditanam meluas di kebun dan pasu, dan gelnya banyak digunakan dalam produk penjagaan kulit.",
+    "plantingDate": "2026-12-20",
+    "actualPhoto": null,
+    "verified": true,
+    "notes": null,
+    "reference": null,
+    "traits": null,
+    "traitsMr": null,
+    "growing": null,
+    "growingMr": null,
+    "illustration": null,
+    "hotspots": [],
+    "traditionalUses": null,
+    "traditionalUsesMr": null,
+    "references": [],
+    "photo": "photos/lidah-buaya.webp",
+    "photoType": "photo",
+    "photoCredit": {
+      "author": "Chris and Kelly",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "cropped": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Aloe_vera_offsets.jpg"
+    },
+    "teamKnowledge": "Can be drunk; used for the hair and skin, and for sunburn.",
+    "teamKnowledgeMr": "Boleh diminum; digunakan untuk rambut dan kulit, serta untuk selaran matahari.",
+    "sharedBy": null
   }
 ]

@@ -2,8 +2,8 @@
   "name": "Roots of Heritage",
   "place": "Gedung Tabib, Pulau Penyengat",
   "team": "Jemaah in Motion",
-  "institution": "Singapore Institute of Technology",
-  "stage": "planning",
+  "institution": "SITTA.YEP",
+  "stage": "planted",
   "plaqueUrl": null,
   "heritageReference": "https://disbudpar.tanjungpinangkota.go.id/destinasi-detail/gedung-tabib",
   "documentary": {
@@ -15,23 +15,135 @@
     {
       "en": "Research & planning",
       "mr": "Kajian dan perancangan",
-      "detailEn": "Prepare plant records, consult local knowledge and plan the approved garden area.",
-      "detailMr": "Menyiapkan catatan tanaman, menggali ilmu tempatan, dan merancang kawasan kebun yang diluluskan.",
-      "status": "current"
+      "detailEn": "Prepared the plant records, consulted local knowledge and planned the approved garden area.",
+      "detailMr": "Menyiapkan catatan tanaman, menggali ilmu tempatan dan merancang kawasan kebun yang diluluskan.",
+      "status": "done"
     },
     {
       "en": "Planting at Gedung Tabib",
       "mr": "Menanam di Gedung Tabib",
-      "detailEn": "Establish the garden, record the plants and document the team's work.",
-      "detailMr": "Membina kebun, mencatat tanaman, dan mendokumentasikan kerja pasukan.",
-      "status": "upcoming"
+      "detailEn": "On 20 December 2026 the team planted the 25 herbs at Gedung Tabib, recorded the plants and documented the work.",
+      "detailMr": "Pada 20 Disember 2026 pasukan menanam 25 jenis herba di Gedung Tabib, mencatat tanaman dan mendokumentasikan kerja ini.",
+      "status": "done"
     },
     {
       "en": "Share & sustain",
       "mr": "Berkongsi dan memelihara",
       "detailEn": "Connect the plaque to this exhibition and continue the garden's story.",
       "detailMr": "Menghubungkan plakat dengan pameran ini dan menyambung kisah kebun.",
-      "status": "upcoming"
+      "status": "current"
+    }
+  ],
+  "socials": {
+    "handle": "sitta.yep",
+    "instagram": "https://www.instagram.com/sitta.yep/",
+    "tiktok": "https://www.tiktok.com/@sitta.yep"
+  },
+  "work": [
+    {
+      "slug": "english-camp",
+      "page": true,
+      "kickerEn": "Education",
+      "kickerMr": "Pendidikan",
+      "titleEn": "English Camp",
+      "titleMr": "Kem Bahasa Inggeris",
+      "summaryEn": "Five days of English lessons for the children of Pulau Penyengat, mixing short lessons with games and group activities.",
+      "summaryMr": "Lima hari kelas Bahasa Inggeris untuk kanak-kanak Pulau Penyengat, menggabungkan pelajaran ringkas dengan permainan dan aktiviti berkumpulan.",
+      "linkEn": "Explore the English camp",
+      "linkMr": "Terokai kem Bahasa Inggeris",
+      "stats": [
+        {
+          "value": "5",
+          "en": "Days of English lessons",
+          "mr": "Hari kelas Bahasa Inggeris"
+        },
+        {
+          "value": "1",
+          "en": "Island community",
+          "mr": "Komuniti pulau"
+        }
+      ],
+      "detailEn": [
+        "Over five days, our team ran an English camp for children on Pulau Penyengat. Each day combined short lessons with games and group activities, so the children could practise English in a relaxed and friendly setting.",
+        "Our aim was to build the children’s confidence in speaking English, and to spend time with the young people of the island that welcomed us. For many of us, it was also the part of the trip where we learned the most from the community."
+      ],
+      "detailMr": [
+        "Selama lima hari, pasukan kami mengendalikan kem Bahasa Inggeris untuk kanak-kanak di Pulau Penyengat. Setiap hari menggabungkan pelajaran ringkas dengan permainan dan aktiviti berkumpulan, supaya kanak-kanak dapat berlatih Bahasa Inggeris dalam suasana yang santai dan mesra.",
+        "Matlamat kami ialah membina keyakinan kanak-kanak untuk bertutur dalam Bahasa Inggeris, dan meluangkan masa bersama anak-anak muda di pulau yang menyambut kami. Bagi kebanyakan kami, inilah juga bahagian perjalanan yang paling banyak mengajar kami tentang masyarakat setempat."
+      ],
+      "highlightsTitleEn": "What the camp covered.",
+      "highlightsTitleMr": "Apa yang diliputi kem ini.",
+      "highlights": [
+        {
+          "en": "Everyday English",
+          "mr": "Bahasa Inggeris harian",
+          "detailEn": "Greetings, introductions and useful words for daily life.",
+          "detailMr": "Ucapan, memperkenalkan diri dan perkataan berguna untuk kehidupan seharian."
+        },
+        {
+          "en": "Speaking through play",
+          "mr": "Bertutur sambil bermain",
+          "detailEn": "Games that got everyone talking, listening and laughing.",
+          "detailMr": "Permainan yang membuat semua orang bercakap, mendengar dan ketawa."
+        },
+        {
+          "en": "Reading and stories",
+          "mr": "Membaca dan bercerita",
+          "detailEn": "Short stories and reading practice in small groups.",
+          "detailMr": "Cerita pendek dan latihan membaca dalam kumpulan kecil."
+        },
+        {
+          "en": "Teamwork",
+          "mr": "Kerja berpasukan",
+          "detailEn": "Group activities where the children worked and created together.",
+          "detailMr": "Aktiviti berkumpulan di mana kanak-kanak bekerja dan berkarya bersama."
+        },
+        {
+          "en": "A final celebration",
+          "mr": "Majlis penutup",
+          "detailEn": "A closing day to celebrate what the children achieved.",
+          "detailMr": "Hari penutup untuk meraikan pencapaian kanak-kanak."
+        }
+      ]
+    },
+    {
+      "slug": "garden",
+      "kickerEn": "Heritage",
+      "kickerMr": "Warisan",
+      "titleEn": "Roots of Heritage garden",
+      "titleMr": "Kebun Roots of Heritage",
+      "summaryEn": "On 20 December 2026 we planted 25 medicinal herbs at Gedung Tabib, each recorded with its name, photo and the knowledge our team shared.",
+      "summaryMr": "Pada 20 Disember 2026 kami menanam 25 jenis herba ubat di Gedung Tabib, setiap satu dicatat dengan nama, gambar dan pengetahuan yang dikongsikan pasukan kami.",
+      "link": "#collection",
+      "linkEn": "Meet the 25 plants",
+      "linkMr": "Kenali 25 tanaman"
+    },
+    {
+      "slug": "school",
+      "kickerEn": "Community",
+      "kickerMr": "Komuniti",
+      "titleEn": "School restoration",
+      "titleMr": "Pemulihan sekolah",
+      "summaryEn": "We worked alongside the community to clean and restore a school on the island, giving its students a brighter place to learn.",
+      "summaryMr": "Kami bekerjasama dengan masyarakat untuk membersihkan dan memulihkan sebuah sekolah di pulau ini, supaya pelajarnya mendapat tempat belajar yang lebih ceria."
+    },
+    {
+      "slug": "beach",
+      "kickerEn": "Environment",
+      "kickerMr": "Alam sekitar",
+      "titleEn": "Beach clean-up",
+      "titleMr": "Pembersihan pantai",
+      "summaryEn": "We cleaned up part of Pulau Penyengat’s shoreline, collecting rubbish left on the beach and washed in by the tide.",
+      "summaryMr": "Kami membersihkan sebahagian pantai Pulau Penyengat, mengutip sampah yang ditinggalkan di pantai dan yang dibawa arus."
+    },
+    {
+      "slug": "history",
+      "kickerEn": "Learning",
+      "kickerMr": "Pembelajaran",
+      "titleEn": "Learning Penyengat’s history",
+      "titleMr": "Mempelajari sejarah Penyengat",
+      "summaryEn": "Pulau Penyengat was the royal seat of the Riau-Lingga Sultanate’s Yang Dipertuan Muda, home of the yellow Masjid Raya Sultan Riau and of Raja Ali Haji, whose Gurindam Dua Belas and writings on language helped shape Malay. We learned how Gedung Tabib and its healers fit into this story.",
+      "summaryMr": "Pulau Penyengat pernah menjadi pusat pemerintahan Yang Dipertuan Muda Kesultanan Riau-Lingga, tempat terletaknya Masjid Raya Sultan Riau yang berwarna kuning, dan tanah kelahiran karya Raja Ali Haji, yang Gurindam Dua Belas serta tulisannya tentang bahasa membantu membentuk bahasa Melayu. Kami belajar bagaimana Gedung Tabib dan para tabibnya menjadi sebahagian daripada kisah ini."
     }
   ]
 }
