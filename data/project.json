@@ -13,8 +13,8 @@
   },
   "timeline": [
     {
-      "en": "Research & planning",
-      "mr": "Kajian dan perancangan",
+      "en": "Research & Planning",
+      "mr": "Kajian dan Perancangan",
       "detailEn": "Prepared the plant records, consulted local knowledge and planned the approved garden area.",
       "detailMr": "Menyiapkan catatan tanaman, menggali ilmu tempatan dan merancang kawasan kebun yang diluluskan.",
       "status": "done"
@@ -27,8 +27,8 @@
       "status": "done"
     },
     {
-      "en": "Share & sustain",
-      "mr": "Berkongsi dan memelihara",
+      "en": "Share & Sustain",
+      "mr": "Berkongsi dan Memelihara",
       "detailEn": "Connect the plaque to this exhibition and continue the garden's story.",
       "detailMr": "Menghubungkan plakat dengan pameran ini dan menyambung kisah kebun.",
       "status": "current"
@@ -145,7 +145,9 @@
           "mr": "Kanak-kanak"
         }
       ],
-      "photo": "assets/work/english-camp.webp"
+      "photo": "assets/work/english-camp.webp",
+      "altEn": "Children and the Jemaah in Motion team smiling and holding up their drawings at the English camp",
+      "altMr": "Kanak-kanak dan pasukan Jemaah in Motion tersenyum sambil mengangkat lukisan mereka di kem Bahasa Inggeris"
     },
     {
       "slug": "garden",
@@ -189,7 +191,9 @@
         }
       ],
       "photo": "assets/work/garden.webp",
-      "photoPosition": "0% 50%"
+      "photoPosition": "0% 50%",
+      "altEn": "The team in raincoats beside the 25 potted herbs in front of Gedung Tabib",
+      "altMr": "Pasukan berjas hujan di sebelah 25 pasu herba di hadapan Gedung Tabib"
     },
     {
       "slug": "school",
@@ -197,8 +201,8 @@
       "kickerMr": "Komuniti",
       "titleEn": "School Restoration",
       "titleMr": "Pemulihan Sekolah",
-      "summaryEn": "We worked alongside the community to clean and restore a school on the island, giving its students a brighter place to learn.",
-      "summaryMr": "Kami bekerjasama dengan masyarakat untuk membersihkan dan memulihkan sebuah sekolah di pulau ini, supaya pelajarnya mendapat tempat belajar yang lebih ceria.",
+      "summaryEn": "We repainted the school’s stage in its theme colours, giving the students a brighter space for performances and gatherings.",
+      "summaryMr": "Kami mengecat semula pentas sekolah dengan warna tema sekolah, memberikan pelajar ruang yang lebih ceria untuk persembahan dan perhimpunan.",
       "art": "school",
       "labelEn": "On Pulau Penyengat",
       "labelMr": "Di Pulau Penyengat",
@@ -216,14 +220,18 @@
       ],
       "tags": [
         {
-          "en": "Restoration",
-          "mr": "Pemulihan"
+          "en": "Painting",
+          "mr": "Mengecat"
         },
         {
           "en": "Community",
           "mr": "Komuniti"
         }
-      ]
+      ],
+      "photo": "assets/work/school.webp?v=2",
+      "photoPosition": "50% 57%",
+      "altEn": "The school stage repainted in red, yellow and green stripes",
+      "altMr": "Pentas sekolah yang dicat semula dengan jalur merah, kuning dan hijau"
     },
     {
       "slug": "beach",
@@ -259,7 +267,9 @@
         }
       ],
       "photo": "assets/work/beach.webp",
-      "photoPosition": "50% 75%"
+      "photoPosition": "50% 75%",
+      "altEn": "The team in gloves by the shoreline after the beach clean-up",
+      "altMr": "Pasukan bersarung tangan di pesisir pantai selepas pembersihan pantai"
     }
   ]
 }
