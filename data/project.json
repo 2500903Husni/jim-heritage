@@ -260,40 +260,6 @@
       ],
       "photo": "assets/work/beach.webp",
       "photoPosition": "50% 75%"
-    },
-    {
-      "slug": "history",
-      "kickerEn": "Learning",
-      "kickerMr": "Pembelajaran",
-      "titleEn": "Learning Penyengat’s History",
-      "titleMr": "Mempelajari Sejarah Penyengat",
-      "summaryEn": "Pulau Penyengat was the royal seat of the Riau-Lingga Sultanate’s Yang Dipertuan Muda, home of the yellow Masjid Raya Sultan Riau and of Raja Ali Haji, whose Gurindam Dua Belas and writings on language helped shape Malay. We learned how Gedung Tabib and its healers fit into this story.",
-      "summaryMr": "Pulau Penyengat pernah menjadi pusat pemerintahan Yang Dipertuan Muda Kesultanan Riau-Lingga, tempat terletaknya Masjid Raya Sultan Riau yang berwarna kuning, dan tanah kelahiran karya Raja Ali Haji, yang Gurindam Dua Belas serta tulisannya tentang bahasa membantu membentuk bahasa Melayu. Kami belajar bagaimana Gedung Tabib dan para tabibnya menjadi sebahagian daripada kisah ini.",
-      "art": "landmark",
-      "labelEn": "On Pulau Penyengat",
-      "labelMr": "Di Pulau Penyengat",
-      "meta": [
-        {
-          "icon": "pin",
-          "en": "Pulau Penyengat",
-          "mr": "Pulau Penyengat"
-        },
-        {
-          "icon": "book",
-          "en": "Riau-Lingga heritage",
-          "mr": "Warisan Riau-Lingga"
-        }
-      ],
-      "tags": [
-        {
-          "en": "History",
-          "mr": "Sejarah"
-        },
-        {
-          "en": "Malay heritage",
-          "mr": "Warisan Melayu"
-        }
-      ]
     }
   ]
 }
