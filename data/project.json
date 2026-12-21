@@ -71,38 +71,78 @@
         "Selama lima hari, pasukan kami mengendalikan kem Bahasa Inggeris untuk kanak-kanak di Pulau Penyengat. Setiap hari menggabungkan pelajaran ringkas dengan permainan dan aktiviti berkumpulan, supaya kanak-kanak dapat berlatih Bahasa Inggeris dalam suasana yang santai dan mesra.",
         "Matlamat kami ialah membina keyakinan kanak-kanak untuk bertutur dalam Bahasa Inggeris, dan meluangkan masa bersama anak-anak muda di pulau yang menyambut kami. Bagi kebanyakan kami, inilah juga bahagian perjalanan yang paling banyak mengajar kami tentang masyarakat setempat."
       ],
-      "highlightsTitleEn": "What the camp covered.",
-      "highlightsTitleMr": "Apa yang diliputi kem ini.",
+      "highlightsTitleEn": "What the Children Learned",
+      "highlightsTitleMr": "Apa yang Dipelajari Kanak-Kanak",
       "highlights": [
         {
-          "en": "Everyday English",
-          "mr": "Bahasa Inggeris harian",
-          "detailEn": "Greetings, introductions and useful words for daily life.",
-          "detailMr": "Ucapan, memperkenalkan diri dan perkataan berguna untuk kehidupan seharian."
+          "numEn": "Camp 1",
+          "numMr": "Kem 1",
+          "en": "Friendship Island",
+          "mr": "Friendship Island",
+          "detailEn": "Introductions and ice-breaker games.",
+          "detailMr": "Memperkenalkan diri dan permainan memecah ais."
         },
         {
-          "en": "Speaking through play",
-          "mr": "Bertutur sambil bermain",
-          "detailEn": "Games that got everyone talking, listening and laughing.",
-          "detailMr": "Permainan yang membuat semua orang bercakap, mendengar dan ketawa."
+          "numEn": "Camp 2",
+          "numMr": "Kem 2",
+          "en": "Let’s Go Shopping",
+          "mr": "Let’s Go Shopping",
+          "detailEn": "Words for buying and selling, then setting up a warung in English.",
+          "detailMr": "Perkataan untuk membeli dan menjual, kemudian membuka warung dalam Bahasa Inggeris."
         },
         {
-          "en": "Reading and stories",
-          "mr": "Membaca dan bercerita",
-          "detailEn": "Short stories and reading practice in small groups.",
-          "detailMr": "Cerita pendek dan latihan membaca dalam kumpulan kecil."
+          "numEn": "Camp 3",
+          "numMr": "Kem 3",
+          "en": "English Olympics",
+          "mr": "English Olympics",
+          "detailEn": "Giving directions and describing pictures in English.",
+          "detailMr": "Memberi arah dan menerangkan gambar dalam Bahasa Inggeris."
         },
         {
-          "en": "Teamwork",
-          "mr": "Kerja berpasukan",
-          "detailEn": "Group activities where the children worked and created together.",
-          "detailMr": "Aktiviti berkumpulan di mana kanak-kanak bekerja dan berkarya bersama."
+          "numEn": "Camps 4–5",
+          "numMr": "Kem 4–5",
+          "en": "Lights, Camera, Action!",
+          "mr": "Lights, Camera, Action!",
+          "detailEn": "Expressing emotions in English.",
+          "detailMr": "Meluahkan emosi dalam Bahasa Inggeris."
         },
         {
-          "en": "A final celebration",
-          "mr": "Majlis penutup",
-          "detailEn": "A closing day to celebrate what the children achieved.",
-          "detailMr": "Hari penutup untuk meraikan pencapaian kanak-kanak."
+          "numEn": "Camp 6",
+          "numMr": "Kem 6",
+          "en": "Sing, Speak and Shine",
+          "mr": "Sing, Speak and Shine",
+          "detailEn": "Sharing encouraging words with each other in English.",
+          "detailMr": "Berkongsi kata-kata semangat antara satu sama lain dalam Bahasa Inggeris."
+        }
+      ],
+      "art": "book",
+      "labelEn": "On Pulau Penyengat",
+      "labelMr": "Di Pulau Penyengat",
+      "meta": [
+        {
+          "icon": "clock",
+          "en": "5 days",
+          "mr": "5 hari"
+        },
+        {
+          "icon": "pin",
+          "en": "Pulau Penyengat",
+          "mr": "Pulau Penyengat"
+        },
+        {
+          "icon": "people",
+          "en": "Children of the island",
+          "mr": "Kanak-kanak pulau ini"
+        }
+      ],
+      "tags": [
+        {
+          "en": "English",
+          "mr": "Bahasa Inggeris"
+        },
+        {
+          "en": "Children",
+          "mr": "Kanak-kanak"
         }
       ]
     },
@@ -110,40 +150,145 @@
       "slug": "garden",
       "kickerEn": "Heritage",
       "kickerMr": "Warisan",
-      "titleEn": "Roots of Heritage garden",
+      "titleEn": "Roots of Heritage Garden",
       "titleMr": "Kebun Roots of Heritage",
       "summaryEn": "On 20 December 2026 we planted 25 medicinal herbs at Gedung Tabib, each recorded with its name, photo and the knowledge our team shared.",
       "summaryMr": "Pada 20 Disember 2026 kami menanam 25 jenis herba ubat di Gedung Tabib, setiap satu dicatat dengan nama, gambar dan pengetahuan yang dikongsikan pasukan kami.",
       "link": "#collection",
       "linkEn": "Meet the 25 plants",
-      "linkMr": "Kenali 25 tanaman"
+      "linkMr": "Kenali 25 tanaman",
+      "art": "leaf",
+      "labelEn": "At Gedung Tabib",
+      "labelMr": "Di Gedung Tabib",
+      "meta": [
+        {
+          "icon": "calendar",
+          "en": "20 Dec 2026",
+          "mr": "20 Dis 2026"
+        },
+        {
+          "icon": "pin",
+          "en": "Gedung Tabib",
+          "mr": "Gedung Tabib"
+        },
+        {
+          "icon": "leaf",
+          "en": "25 medicinal herbs",
+          "mr": "25 jenis herba ubat"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Heritage",
+          "mr": "Warisan"
+        },
+        {
+          "en": "Plants",
+          "mr": "Tanaman"
+        }
+      ]
     },
     {
       "slug": "school",
       "kickerEn": "Community",
       "kickerMr": "Komuniti",
-      "titleEn": "School restoration",
-      "titleMr": "Pemulihan sekolah",
+      "titleEn": "School Restoration",
+      "titleMr": "Pemulihan Sekolah",
       "summaryEn": "We worked alongside the community to clean and restore a school on the island, giving its students a brighter place to learn.",
-      "summaryMr": "Kami bekerjasama dengan masyarakat untuk membersihkan dan memulihkan sebuah sekolah di pulau ini, supaya pelajarnya mendapat tempat belajar yang lebih ceria."
+      "summaryMr": "Kami bekerjasama dengan masyarakat untuk membersihkan dan memulihkan sebuah sekolah di pulau ini, supaya pelajarnya mendapat tempat belajar yang lebih ceria.",
+      "art": "school",
+      "labelEn": "On Pulau Penyengat",
+      "labelMr": "Di Pulau Penyengat",
+      "meta": [
+        {
+          "icon": "pin",
+          "en": "Pulau Penyengat",
+          "mr": "Pulau Penyengat"
+        },
+        {
+          "icon": "people",
+          "en": "With the community",
+          "mr": "Bersama masyarakat"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Restoration",
+          "mr": "Pemulihan"
+        },
+        {
+          "en": "Community",
+          "mr": "Komuniti"
+        }
+      ]
     },
     {
       "slug": "beach",
       "kickerEn": "Environment",
       "kickerMr": "Alam sekitar",
-      "titleEn": "Beach clean-up",
-      "titleMr": "Pembersihan pantai",
+      "titleEn": "Beach Clean-Up",
+      "titleMr": "Pembersihan Pantai",
       "summaryEn": "We cleaned up part of Pulau Penyengat’s shoreline, collecting rubbish left on the beach and washed in by the tide.",
-      "summaryMr": "Kami membersihkan sebahagian pantai Pulau Penyengat, mengutip sampah yang ditinggalkan di pantai dan yang dibawa arus."
+      "summaryMr": "Kami membersihkan sebahagian pantai Pulau Penyengat, mengutip sampah yang ditinggalkan di pantai dan yang dibawa arus.",
+      "art": "wave",
+      "labelEn": "On Pulau Penyengat",
+      "labelMr": "Di Pulau Penyengat",
+      "meta": [
+        {
+          "icon": "pin",
+          "en": "Pulau Penyengat shoreline",
+          "mr": "Pesisir pantai Pulau Penyengat"
+        },
+        {
+          "icon": "people",
+          "en": "Team clean-up",
+          "mr": "Pembersihan oleh pasukan"
+        }
+      ],
+      "tags": [
+        {
+          "en": "Environment",
+          "mr": "Alam sekitar"
+        },
+        {
+          "en": "Clean-up",
+          "mr": "Pembersihan"
+        }
+      ]
     },
     {
       "slug": "history",
       "kickerEn": "Learning",
       "kickerMr": "Pembelajaran",
-      "titleEn": "Learning Penyengat’s history",
-      "titleMr": "Mempelajari sejarah Penyengat",
+      "titleEn": "Learning Penyengat’s History",
+      "titleMr": "Mempelajari Sejarah Penyengat",
       "summaryEn": "Pulau Penyengat was the royal seat of the Riau-Lingga Sultanate’s Yang Dipertuan Muda, home of the yellow Masjid Raya Sultan Riau and of Raja Ali Haji, whose Gurindam Dua Belas and writings on language helped shape Malay. We learned how Gedung Tabib and its healers fit into this story.",
-      "summaryMr": "Pulau Penyengat pernah menjadi pusat pemerintahan Yang Dipertuan Muda Kesultanan Riau-Lingga, tempat terletaknya Masjid Raya Sultan Riau yang berwarna kuning, dan tanah kelahiran karya Raja Ali Haji, yang Gurindam Dua Belas serta tulisannya tentang bahasa membantu membentuk bahasa Melayu. Kami belajar bagaimana Gedung Tabib dan para tabibnya menjadi sebahagian daripada kisah ini."
+      "summaryMr": "Pulau Penyengat pernah menjadi pusat pemerintahan Yang Dipertuan Muda Kesultanan Riau-Lingga, tempat terletaknya Masjid Raya Sultan Riau yang berwarna kuning, dan tanah kelahiran karya Raja Ali Haji, yang Gurindam Dua Belas serta tulisannya tentang bahasa membantu membentuk bahasa Melayu. Kami belajar bagaimana Gedung Tabib dan para tabibnya menjadi sebahagian daripada kisah ini.",
+      "art": "landmark",
+      "labelEn": "On Pulau Penyengat",
+      "labelMr": "Di Pulau Penyengat",
+      "meta": [
+        {
+          "icon": "pin",
+          "en": "Pulau Penyengat",
+          "mr": "Pulau Penyengat"
+        },
+        {
+          "icon": "book",
+          "en": "Riau-Lingga heritage",
+          "mr": "Warisan Riau-Lingga"
+        }
+      ],
+      "tags": [
+        {
+          "en": "History",
+          "mr": "Sejarah"
+        },
+        {
+          "en": "Malay heritage",
+          "mr": "Warisan Melayu"
+        }
+      ]
     }
   ]
 }
