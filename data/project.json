@@ -144,7 +144,8 @@
           "en": "Children",
           "mr": "Kanak-kanak"
         }
-      ]
+      ],
+      "photo": "assets/work/english-camp.webp"
     },
     {
       "slug": "garden",
@@ -186,7 +187,9 @@
           "en": "Plants",
           "mr": "Tanaman"
         }
-      ]
+      ],
+      "photo": "assets/work/garden.webp",
+      "photoPosition": "0% 50%"
     },
     {
       "slug": "school",
@@ -254,7 +257,9 @@
           "en": "Clean-up",
           "mr": "Pembersihan"
         }
-      ]
+      ],
+      "photo": "assets/work/beach.webp",
+      "photoPosition": "50% 75%"
     },
     {
       "slug": "history",

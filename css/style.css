@@ -211,3 +211,4 @@ button.event-go{background:none;border:0;border-bottom:1px solid #9b7c43;padding
 .camp-num{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#8b794e;padding-top:3px}
 .work-pop-list li.has-num{grid-template-columns:108px 1fr}.camp-num{white-space:nowrap}
 a.event-go{border-bottom:1px solid #9b7c43;padding-bottom:3px}
+.work-pop-photo{max-height:380px;object-position:center 40%}
