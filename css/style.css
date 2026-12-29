@@ -45,8 +45,8 @@ footer .arabic-mark{color:#d6c497;border-color:#e9dfc74d}
 .mission-card h3{font-size:24px;line-height:1.2}
 .mission-card p{margin-top:12px;font-size:15px}
 .mission-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #4d1b2314}
-@media(min-width:720px){.mission{grid-template-columns:repeat(3,1fr);gap:24px}}
-@media(max-width:719px){.mission-card{aspect-ratio:auto;min-height:220px}}
+@media(min-width:1000px){.mission{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}}
+@media(max-width:999px){.mission{grid-template-columns:minmax(0,1fr);gap:18px}.mission-card{aspect-ratio:auto;min-height:220px}}
 
 /* Logo: Zemaah In Motion badge */
 .brand{flex-direction:row;align-items:center;gap:11px}

@@ -22,10 +22,6 @@
     "traditionalUsesMr": "Bahagian yang paling kerap dipakai ialah daun. Monograf menggolongkan kegunaan ini sebagai kegunaan tradisional.",
     "references": [
       {
-        "name": "Malaysian Herbal Monograph: Urang-aring leaves",
-        "url": "https://globinmed.com/?p=31588"
-      },
-      {
         "name": "PROSEA: Eclipta prostrata",
         "url": "https://uses.plantnet-project.org/en/Eclipta_alba_(PROSEA)"
       }
@@ -139,10 +135,6 @@
     "traditionalUsesMr": "Daun dikeringkan dan dikisar dengan air jadi pes untuk hiasan.",
     "references": [
       {
-        "name": "UiTM: henna in Malay culture",
-        "url": "https://ir.uitm.edu.my/78716/1/78716.pdf"
-      },
-      {
         "name": "Othman et al. (2021), henna in Malay ethnobotany",
         "url": "https://ejournal.ukm.my/islamiyyat/article/view/48497"
       },
@@ -186,10 +178,6 @@
     "traditionalUses": "FRIM also records a decoction of senduduk leaves with vinegar, ginger and bonglai for leucorrhoea.",
     "traditionalUsesMr": "FRIM juga mencatat air rebusan daun senduduk dengan cuka, jahe, dan bonglai untuk keputihan.",
     "references": [
-      {
-        "name": "FRIM: Senduduk",
-        "url": "https://www.forestry.gov.my/en/medicinal-plants/item/senduduk"
-      },
       {
         "name": "PROSEA: Melastoma malabathricum",
         "url": "https://prosea.prota4u.org/view.aspx?id=1187"
@@ -300,14 +288,6 @@
     "traditionalUses": "Leaves are used; the oil is applied externally rather than eaten.",
     "traditionalUsesMr": "Daunnya dipakai; minyaknya disapu di luar badan, bukan dimakan.",
     "references": [
-      {
-        "name": "FRIM: Serai wangi",
-        "url": "https://www.forestry.gov.my/images/info-perhutanan/tumbuhan-ubatan/seraiwangi.pdf"
-      },
-      {
-        "name": "USIM: Cymbopogon nardus in Malay tradition",
-        "url": "https://uijournal.usim.edu.my/index.php/uij/article/download/106/100"
-      },
       {
         "name": "FRIM, bertungku and Malay practitioners (2025)",
         "url": "https://jtfs.frim.gov.my/jtfs/article/download/3280/2002/5000"
@@ -444,10 +424,6 @@
     "traditionalUsesMr": "Daun segar yang dipakai. Kajian yang lebih besar masih diperlukan tentang kesannya pada penghasilan susu ibu.",
     "references": [
       {
-        "name": "Malaysian Herbal Monograph note: Coleus amboinicus",
-        "url": "https://globinmed.com/?p=24709"
-      },
-      {
         "name": "Damanik et al. (2006), torbangun trial",
         "url": "https://pubmed.ncbi.nlm.nih.gov/16672214/"
       },
@@ -569,12 +545,6 @@
     "hotspots": [],
     "traditionalUses": "The monograph describes these as folk uses that are not supported by experimental or clinical data.",
     "traditionalUsesMr": "Monograf menerangkan semua ini sebagai kegunaan tradisional yang tak disokong data uji kaji atau klinikal.",
-    "references": [
-      {
-        "name": "Malaysian Herbal Monograph: Bongelai rhizome",
-        "url": "https://globinmed.com/medicinal_herbs/zingiber-montanum-j-koenig-link-ex-a-dietr"
-      }
-    ],
     "photo": "photos/bonglai.webp",
     "photoType": "photo",
     "photoCredit": {
@@ -613,10 +583,6 @@
       {
         "name": "Zakaria et al. (2023), Journal of Herbal Medicine",
         "url": "https://irep.iium.edu.my/107129/"
-      },
-      {
-        "name": "Review of keji beling, Jurnal Jamu Indonesia (2025)",
-        "url": "https://jamu-journal.ipb.ac.id/index.php/JJI/article/download/305/188"
       }
     ],
     "photo": "photos/kaca-beling.webp",
@@ -679,11 +645,11 @@
   {
     "id": 17,
     "name": "Daun Kekbong",
-    "latin": null,
+    "latin": "Impatiens balsamina",
     "image": null,
-    "description": "A local name from the Gedung Tabib planting list, confirmed by our team. No published botanical record of this name has been found, so its scientific name has not yet been matched.",
-    "englishName": null,
-    "descriptionMr": "Nama tempatan daripada senarai penanaman Gedung Tabib, yang telah disahkan oleh pasukan kami. Tiada rekod botani yang diterbitkan untuk nama ini ditemui, jadi nama saintifiknya belum dipadankan.",
+    "description": "Daun Kekbong is the name on our Gedung Tabib planting list. It appears to match keembong, or garden balsam (Impatiens balsamina), a common Malay garden plant whose crushed leaves are traditionally used on sore, pus-filled nails, which is the use our team shared with us.",
+    "englishName": "Garden balsam (keembong)",
+    "descriptionMr": "Daun Kekbong ialah nama dalam senarai tanaman kami di Gedung Tabib. Ia nampaknya sepadan dengan keembong, atau balsam taman (Impatiens balsamina), tumbuhan taman Melayu yang daunnya ditumbuk dan secara tradisi digunakan pada kuku yang sakit dan bernanah, iaitu kegunaan yang dikongsikan oleh pasukan kami.",
     "plantingDate": "2026-12-20",
     "actualPhoto": null,
     "verified": true,
@@ -698,9 +664,15 @@
     "traditionalUses": null,
     "traditionalUsesMr": null,
     "references": [],
-    "photo": null,
-    "photoType": null,
-    "photoCredit": null,
+    "photo": "photos/kekbong.webp",
+    "photoType": "photo",
+    "photoCredit": {
+      "author": "Billjones94",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "cropped": false,
+      "source": "https://commons.wikimedia.org/wiki/File:Balsam_(Impatiens_balsamina)_plant_in_West_Bengal,_India.jpg"
+    },
     "teamKnowledge": "Used for ingrown nails and for anything that has turned to pus (bernanah).",
     "teamKnowledgeMr": "Digunakan untuk kuku tumbuh ke dalam dan apa-apa yang bernanah.",
     "sharedBy": null
@@ -949,10 +921,6 @@
       {
         "name": "Journal of Ethnopharmacology (2011)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/21354289/"
-      },
-      {
-        "name": "Malaysian Department of Agriculture notes, via GlobinMed",
-        "url": "https://globinmed.com/?p=24831"
       }
     ],
     "photo": "photos/daun-kari.webp",
