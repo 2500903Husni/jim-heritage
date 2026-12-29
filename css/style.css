@@ -255,3 +255,4 @@ footer>div:nth-child(2){gap:14px}
 .dialog-top{gap:10px}
 .copylink{margin-left:auto;background:none;border:1px solid #b39da0;color:var(--green);font-size:13px;font-weight:600;padding:0 14px;min-height:44px;border-radius:2px}
 .copylink:hover{background:var(--green);color:var(--cream)}
+.story-photo{margin:0}.story-photo img{display:block;width:100%;height:auto;max-height:min(46vh,420px);object-fit:cover;object-position:center 40%;background:#e4d9c3}

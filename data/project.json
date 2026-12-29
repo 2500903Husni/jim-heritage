@@ -270,5 +270,14 @@
       "altEn": "The team in gloves by the shoreline after the beach clean-up",
       "altMr": "Pasukan bersarung tangan di pesisir pantai selepas pembersihan pantai"
     }
-  ]
+  ],
+  "storyPhoto": {
+    "photo": "assets/work/garden.webp",
+    "width": 1100,
+    "height": 619,
+    "altEn": "The Jemaah in Motion team in raincoats with the potted herbs in front of the ruined walls of Gedung Tabib",
+    "altMr": "Pasukan Jemaah in Motion berjas hujan bersama pasu herba di hadapan dinding runtuh Gedung Tabib",
+    "creditEn": "Photo: Jemaah in Motion (<span class=\"sc\">sitta.yep</span>), planting day at Gedung Tabib",
+    "creditMr": "Gambar: Jemaah in Motion (<span class=\"sc\">sitta.yep</span>), hari penanaman di Gedung Tabib"
+  }
 }
